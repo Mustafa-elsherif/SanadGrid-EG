@@ -1,5 +1,11 @@
 # سَنَد · SanadGrid-EG
 
+**[وِصال · تدرّب على مواجهة السيول](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html)** · [Research and live demo guide](docs/WISAL.md) · [Notebook](notebooks/04-wisal.ipynb)
+
+![Wisal flood response simulator](docs/images/wisal.jpg)
+
+Choose pump and maintenance hours before seeing the afternoon sun. Compare six policies and a perfect-information bound across 589 historical station-days and 27 simulated equipment and inflow conditions.
+
 Solar and battery sizing for Egyptian emergency relief workshops using measured Aswan and Asyut irradiation.
 
 **[Open the Arabic dashboard](https://mustafa-elsherif.github.io/SanadGrid-EG/)** · [Methods](docs/METHOD.md) · [Data provenance](docs/DATA.md) · [Reproduction](docs/RUNBOOK.md) · [Releases](https://github.com/Mustafa-elsherif/SanadGrid-EG/releases)
