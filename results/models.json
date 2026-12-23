@@ -1,0 +1,5052 @@
+{
+  "scores": {
+    "persistence": {
+      "MAE": 0.2899,
+      "RMSE": 0.5266,
+      "bias": -0.0018,
+      "p90": 0.6082
+    },
+    "Ridge": {
+      "MAE": 0.2821,
+      "RMSE": 0.4726,
+      "bias": -0.0273,
+      "p90": 0.5273
+    },
+    "ExtraTrees": {
+      "MAE": 0.2843,
+      "RMSE": 0.4801,
+      "bias": -0.0231,
+      "p90": 0.5848
+    },
+    "MLP": {
+      "MAE": 0.2702,
+      "RMSE": 0.4634,
+      "bias": -0.0257,
+      "p90": 0.533
+    }
+  },
+  "groups": {
+    "Aswan": {
+      "persistence": {
+        "MAE": 0.2746,
+        "RMSE": 0.5179,
+        "bias": 0.0086,
+        "p90": 0.5497
+      },
+      "Ridge": {
+        "MAE": 0.2737,
+        "RMSE": 0.4849,
+        "bias": 0.0012,
+        "p90": 0.4755
+      },
+      "ExtraTrees": {
+        "MAE": 0.284,
+        "RMSE": 0.5104,
+        "bias": 0.0032,
+        "p90": 0.5212
+      },
+      "MLP": {
+        "MAE": 0.2651,
+        "RMSE": 0.4943,
+        "bias": 0.01,
+        "p90": 0.4304
+      }
+    },
+    "Asyut": {
+      "persistence": {
+        "MAE": 0.307,
+        "RMSE": 0.536,
+        "bias": -0.0134,
+        "p90": 0.6322
+      },
+      "Ridge": {
+        "MAE": 0.2915,
+        "RMSE": 0.4586,
+        "bias": -0.0591,
+        "p90": 0.5668
+      },
+      "ExtraTrees": {
+        "MAE": 0.2847,
+        "RMSE": 0.4438,
+        "bias": -0.0525,
+        "p90": 0.6092
+      },
+      "MLP": {
+        "MAE": 0.2759,
+        "RMSE": 0.4263,
+        "bias": -0.0655,
+        "p90": 0.5787
+      }
+    }
+  },
+  "predictions": [
+    {
+      "actual": 4.62194,
+      "persistence": 4.55917,
+      "station": "Aswan",
+      "period": "2010-01-05",
+      "Ridge": 4.43236,
+      "ExtraTrees": 4.47096,
+      "MLP": 4.34361
+    },
+    {
+      "actual": 4.65333,
+      "persistence": 4.62194,
+      "station": "Aswan",
+      "period": "2010-01-06",
+      "Ridge": 4.47051,
+      "ExtraTrees": 4.49576,
+      "MLP": 4.38105
+    },
+    {
+      "actual": 4.52611,
+      "persistence": 4.65333,
+      "station": "Aswan",
+      "period": "2010-01-07",
+      "Ridge": 4.49251,
+      "ExtraTrees": 4.48546,
+      "MLP": 4.40358
+    },
+    {
+      "actual": 4.62528,
+      "persistence": 4.52611,
+      "station": "Aswan",
+      "period": "2010-01-08",
+      "Ridge": 4.43176,
+      "ExtraTrees": 4.393,
+      "MLP": 4.34933
+    },
+    {
+      "actual": 4.72889,
+      "persistence": 4.62528,
+      "station": "Aswan",
+      "period": "2010-01-09",
+      "Ridge": 4.48975,
+      "ExtraTrees": 4.40933,
+      "MLP": 4.40558
+    },
+    {
+      "actual": 4.81667,
+      "persistence": 4.72889,
+      "station": "Aswan",
+      "period": "2010-01-10",
+      "Ridge": 4.55032,
+      "ExtraTrees": 4.31914,
+      "MLP": 4.46436
+    },
+    {
+      "actual": 4.88306,
+      "persistence": 4.81667,
+      "station": "Aswan",
+      "period": "2010-01-11",
+      "Ridge": 4.60287,
+      "ExtraTrees": 4.44777,
+      "MLP": 4.5158
+    },
+    {
+      "actual": 4.84917,
+      "persistence": 4.88306,
+      "station": "Aswan",
+      "period": "2010-01-12",
+      "Ridge": 4.64447,
+      "ExtraTrees": 4.51324,
+      "MLP": 4.55786
+    },
+    {
+      "actual": 4.61806,
+      "persistence": 4.84917,
+      "station": "Aswan",
+      "period": "2010-01-13",
+      "Ridge": 4.63386,
+      "ExtraTrees": 4.49967,
+      "MLP": 4.5495
+    },
+    {
+      "actual": 4.81056,
+      "persistence": 4.61806,
+      "station": "Aswan",
+      "period": "2010-01-14",
+      "Ridge": 4.5203,
+      "ExtraTrees": 4.57177,
+      "MLP": 4.44754
+    },
+    {
+      "actual": 4.49861,
+      "persistence": 4.81056,
+      "station": "Aswan",
+      "period": "2010-01-15",
+      "Ridge": 4.62865,
+      "ExtraTrees": 4.53055,
+      "MLP": 4.55054
+    },
+    {
+      "actual": 4.19861,
+      "persistence": 4.49861,
+      "station": "Aswan",
+      "period": "2010-01-16",
+      "Ridge": 4.47329,
+      "ExtraTrees": 4.43667,
+      "MLP": 4.41404
+    },
+    {
+      "actual": 3.93889,
+      "persistence": 4.19861,
+      "station": "Aswan",
+      "period": "2010-01-17",
+      "Ridge": 4.32442,
+      "ExtraTrees": 4.45196,
+      "MLP": 4.29674
+    },
+    {
+      "actual": 4.69278,
+      "persistence": 3.93889,
+      "station": "Aswan",
+      "period": "2010-01-18",
+      "Ridge": 4.19687,
+      "ExtraTrees": 4.2912,
+      "MLP": 4.21892
+    },
+    {
+      "actual": 4.91972,
+      "persistence": 4.69278,
+      "station": "Aswan",
+      "period": "2010-01-19",
+      "Ridge": 4.59996,
+      "ExtraTrees": 4.19717,
+      "MLP": 4.53745
+    },
+    {
+      "actual": 4.85389,
+      "persistence": 4.91972,
+      "station": "Aswan",
+      "period": "2010-01-20",
+      "Ridge": 4.72755,
+      "ExtraTrees": 4.33745,
+      "MLP": 4.68696
+    },
+    {
+      "actual": 4.79889,
+      "persistence": 4.85389,
+      "station": "Aswan",
+      "period": "2010-01-21",
+      "Ridge": 4.70217,
+      "ExtraTrees": 3.80327,
+      "MLP": 4.65932
+    },
+    {
+      "actual": 4.98417,
+      "persistence": 4.79889,
+      "station": "Aswan",
+      "period": "2010-01-22",
+      "Ridge": 4.68269,
+      "ExtraTrees": 4.36588,
+      "MLP": 4.63889
+    },
+    {
+      "actual": 5.00889,
+      "persistence": 4.98417,
+      "station": "Aswan",
+      "period": "2010-01-23",
+      "Ridge": 4.78918,
+      "ExtraTrees": 4.57694,
+      "MLP": 4.77254
+    },
+    {
+      "actual": 4.91194,
+      "persistence": 5.00889,
+      "station": "Aswan",
+      "period": "2010-01-24",
+      "Ridge": 4.81187,
+      "ExtraTrees": 4.67338,
+      "MLP": 4.80444
+    },
+    {
+      "actual": 5.15917,
+      "persistence": 4.91194,
+      "station": "Aswan",
+      "period": "2010-01-25",
+      "Ridge": 4.77113,
+      "ExtraTrees": 4.6104,
+      "MLP": 4.7572
+    },
+    {
+      "actual": 5.10889,
+      "persistence": 5.15917,
+      "station": "Aswan",
+      "period": "2010-01-26",
+      "Ridge": 4.9107,
+      "ExtraTrees": 4.90244,
+      "MLP": 4.94062
+    },
+    {
+      "actual": 4.63778,
+      "persistence": 5.10889,
+      "station": "Aswan",
+      "period": "2010-01-27",
+      "Ridge": 4.89481,
+      "ExtraTrees": 4.90177,
+      "MLP": 4.92272
+    },
+    {
+      "actual": 5.1875,
+      "persistence": 4.63778,
+      "station": "Aswan",
+      "period": "2010-01-28",
+      "Ridge": 4.65892,
+      "ExtraTrees": 4.76353,
+      "MLP": 4.64038
+    },
+    {
+      "actual": 5.07667,
+      "persistence": 5.1875,
+      "station": "Aswan",
+      "period": "2010-01-29",
+      "Ridge": 4.95743,
+      "ExtraTrees": 4.99196,
+      "MLP": 5.00484
+    },
+    {
+      "actual": 4.10556,
+      "persistence": 5.07667,
+      "station": "Aswan",
+      "period": "2010-01-30",
+      "Ridge": 4.91049,
+      "ExtraTrees": 4.69415,
+      "MLP": 4.95435
+    },
+    {
+      "actual": 4.69417,
+      "persistence": 4.10556,
+      "station": "Aswan",
+      "period": "2010-01-31",
+      "Ridge": 4.41358,
+      "ExtraTrees": 4.71678,
+      "MLP": 4.49178
+    },
+    {
+      "actual": 4.9025,
+      "persistence": 4.69417,
+      "station": "Aswan",
+      "period": "2010-02-01",
+      "Ridge": 4.73306,
+      "ExtraTrees": 4.7082,
+      "MLP": 4.74589
+    },
+    {
+      "actual": 5.24528,
+      "persistence": 4.9025,
+      "station": "Aswan",
+      "period": "2010-02-02",
+      "Ridge": 4.85373,
+      "ExtraTrees": 4.76684,
+      "MLP": 4.88985
+    },
+    {
+      "actual": 5.36417,
+      "persistence": 5.31917,
+      "station": "Aswan",
+      "period": "2010-02-05",
+      "Ridge": 5.10791,
+      "ExtraTrees": 5.20633,
+      "MLP": 5.18749
+    },
+    {
+      "actual": 5.54167,
+      "persistence": 5.36417,
+      "station": "Aswan",
+      "period": "2010-02-06",
+      "Ridge": 5.14387,
+      "ExtraTrees": 5.27565,
+      "MLP": 5.22557
+    },
+    {
+      "actual": 5.47528,
+      "persistence": 5.54167,
+      "station": "Aswan",
+      "period": "2010-02-07",
+      "Ridge": 5.24936,
+      "ExtraTrees": 5.33824,
+      "MLP": 5.34483
+    },
+    {
+      "actual": 5.51778,
+      "persistence": 5.47528,
+      "station": "Aswan",
+      "period": "2010-02-08",
+      "Ridge": 5.22739,
+      "ExtraTrees": 5.38458,
+      "MLP": 5.31767
+    },
+    {
+      "actual": 5.64583,
+      "persistence": 5.51778,
+      "station": "Aswan",
+      "period": "2010-02-09",
+      "Ridge": 5.26258,
+      "ExtraTrees": 5.38706,
+      "MLP": 5.35792
+    },
+    {
+      "actual": 5.61972,
+      "persistence": 5.64583,
+      "station": "Aswan",
+      "period": "2010-02-10",
+      "Ridge": 5.34271,
+      "ExtraTrees": 5.38144,
+      "MLP": 5.44912
+    },
+    {
+      "actual": 5.68306,
+      "persistence": 5.61972,
+      "station": "Aswan",
+      "period": "2010-02-11",
+      "Ridge": 5.34233,
+      "ExtraTrees": 5.37071,
+      "MLP": 5.44272
+    },
+    {
+      "actual": 4.96861,
+      "persistence": 5.68306,
+      "station": "Aswan",
+      "period": "2010-02-12",
+      "Ridge": 5.38892,
+      "ExtraTrees": 5.48979,
+      "MLP": 5.49999
+    },
+    {
+      "actual": 5.74444,
+      "persistence": 4.96861,
+      "station": "Aswan",
+      "period": "2010-02-13",
+      "Ridge": 5.02867,
+      "ExtraTrees": 4.99297,
+      "MLP": 5.13136
+    },
+    {
+      "actual": 5.38694,
+      "persistence": 5.74444,
+      "station": "Aswan",
+      "period": "2010-02-14",
+      "Ridge": 5.4484,
+      "ExtraTrees": 5.56525,
+      "MLP": 5.56831
+    },
+    {
+      "actual": 5.34083,
+      "persistence": 5.38694,
+      "station": "Aswan",
+      "period": "2010-02-15",
+      "Ridge": 5.27524,
+      "ExtraTrees": 5.40972,
+      "MLP": 5.3881
+    },
+    {
+      "actual": 5.27417,
+      "persistence": 5.34083,
+      "station": "Aswan",
+      "period": "2010-02-16",
+      "Ridge": 5.26516,
+      "ExtraTrees": 5.28874,
+      "MLP": 5.38224
+    },
+    {
+      "actual": 5.52694,
+      "persistence": 5.27417,
+      "station": "Aswan",
+      "period": "2010-02-17",
+      "Ridge": 5.24447,
+      "ExtraTrees": 5.19696,
+      "MLP": 5.36566
+    },
+    {
+      "actual": 5.4375,
+      "persistence": 5.52694,
+      "station": "Aswan",
+      "period": "2010-02-18",
+      "Ridge": 5.39107,
+      "ExtraTrees": 5.549,
+      "MLP": 5.49005
+    },
+    {
+      "actual": 5.60694,
+      "persistence": 5.4375,
+      "station": "Aswan",
+      "period": "2010-02-19",
+      "Ridge": 5.35873,
+      "ExtraTrees": 5.37543,
+      "MLP": 5.46888
+    },
+    {
+      "actual": 5.87528,
+      "persistence": 5.60694,
+      "station": "Aswan",
+      "period": "2010-02-20",
+      "Ridge": 5.46199,
+      "ExtraTrees": 5.48996,
+      "MLP": 5.55137
+    },
+    {
+      "actual": 6.00083,
+      "persistence": 5.87528,
+      "station": "Aswan",
+      "period": "2010-02-21",
+      "Ridge": 5.61711,
+      "ExtraTrees": 5.61865,
+      "MLP": 5.7453
+    },
+    {
+      "actual": 6.02278,
+      "persistence": 6.00083,
+      "station": "Aswan",
+      "period": "2010-02-22",
+      "Ridge": 5.69765,
+      "ExtraTrees": 5.86898,
+      "MLP": 5.86894
+    },
+    {
+      "actual": 5.75306,
+      "persistence": 6.02278,
+      "station": "Aswan",
+      "period": "2010-02-23",
+      "Ridge": 5.72408,
+      "ExtraTrees": 5.8836,
+      "MLP": 5.90257
+    },
+    {
+      "actual": 5.80889,
+      "persistence": 5.75306,
+      "station": "Aswan",
+      "period": "2010-02-24",
+      "Ridge": 5.598,
+      "ExtraTrees": 5.67711,
+      "MLP": 5.69455
+    },
+    {
+      "actual": 5.70639,
+      "persistence": 5.80889,
+      "station": "Aswan",
+      "period": "2010-02-25",
+      "Ridge": 5.64239,
+      "ExtraTrees": 5.67252,
+      "MLP": 5.74406
+    },
+    {
+      "actual": 4.58556,
+      "persistence": 5.70639,
+      "station": "Aswan",
+      "period": "2010-02-26",
+      "Ridge": 5.60402,
+      "ExtraTrees": 5.79844,
+      "MLP": 5.68526
+    },
+    {
+      "actual": 5.22333,
+      "persistence": 4.58556,
+      "station": "Aswan",
+      "period": "2010-02-27",
+      "Ridge": 5.03288,
+      "ExtraTrees": 5.4914,
+      "MLP": 5.31676
+    },
+    {
+      "actual": 5.93694,
+      "persistence": 5.22333,
+      "station": "Aswan",
+      "period": "2010-02-28",
+      "Ridge": 5.38207,
+      "ExtraTrees": 5.82076,
+      "MLP": 5.50839
+    },
+    {
+      "actual": 6.225,
+      "persistence": 5.93694,
+      "station": "Aswan",
+      "period": "2010-03-01",
+      "Ridge": 5.77104,
+      "ExtraTrees": 5.92348,
+      "MLP": 5.90429
+    },
+    {
+      "actual": 6.0825,
+      "persistence": 6.225,
+      "station": "Aswan",
+      "period": "2010-03-02",
+      "Ridge": 5.9374,
+      "ExtraTrees": 6.13221,
+      "MLP": 6.18813
+    },
+    {
+      "actual": 6.26278,
+      "persistence": 6.0825,
+      "station": "Aswan",
+      "period": "2010-03-03",
+      "Ridge": 5.87854,
+      "ExtraTrees": 6.09137,
+      "MLP": 6.06877
+    },
+    {
+      "actual": 6.46889,
+      "persistence": 6.26278,
+      "station": "Aswan",
+      "period": "2010-03-04",
+      "Ridge": 5.98866,
+      "ExtraTrees": 6.16042,
+      "MLP": 6.26342
+    },
+    {
+      "actual": 6.70806,
+      "persistence": 6.46889,
+      "station": "Aswan",
+      "period": "2010-03-05",
+      "Ridge": 6.11237,
+      "ExtraTrees": 6.34527,
+      "MLP": 6.43767
+    },
+    {
+      "actual": 6.34417,
+      "persistence": 6.70806,
+      "station": "Aswan",
+      "period": "2010-03-06",
+      "Ridge": 6.25344,
+      "ExtraTrees": 6.51077,
+      "MLP": 6.60634
+    },
+    {
+      "actual": 6.41222,
+      "persistence": 6.34417,
+      "station": "Aswan",
+      "period": "2010-03-07",
+      "Ridge": 6.07901,
+      "ExtraTrees": 6.26019,
+      "MLP": 6.36176
+    },
+    {
+      "actual": 6.06722,
+      "persistence": 6.41222,
+      "station": "Aswan",
+      "period": "2010-03-08",
+      "Ridge": 6.13065,
+      "ExtraTrees": 6.20036,
+      "MLP": 6.4133
+    },
+    {
+      "actual": 6.10111,
+      "persistence": 6.06722,
+      "station": "Aswan",
+      "period": "2010-03-09",
+      "Ridge": 5.96621,
+      "ExtraTrees": 6.05454,
+      "MLP": 6.15633
+    },
+    {
+      "actual": 6.13389,
+      "persistence": 6.10111,
+      "station": "Aswan",
+      "period": "2010-03-10",
+      "Ridge": 6.00007,
+      "ExtraTrees": 6.27659,
+      "MLP": 6.19551
+    },
+    {
+      "actual": 6.41611,
+      "persistence": 6.13389,
+      "station": "Aswan",
+      "period": "2010-03-11",
+      "Ridge": 6.0334,
+      "ExtraTrees": 6.36096,
+      "MLP": 6.23393
+    },
+    {
+      "actual": 6.44111,
+      "persistence": 6.41611,
+      "station": "Aswan",
+      "period": "2010-03-12",
+      "Ridge": 6.19729,
+      "ExtraTrees": 6.32569,
+      "MLP": 6.4362
+    },
+    {
+      "actual": 6.08611,
+      "persistence": 6.44111,
+      "station": "Aswan",
+      "period": "2010-03-13",
+      "Ridge": 6.22661,
+      "ExtraTrees": 6.35296,
+      "MLP": 6.45855
+    },
+    {
+      "actual": 5.65972,
+      "persistence": 6.08611,
+      "station": "Aswan",
+      "period": "2010-03-14",
+      "Ridge": 6.05712,
+      "ExtraTrees": 6.30467,
+      "MLP": 6.22048
+    },
+    {
+      "actual": 6.03417,
+      "persistence": 5.65972,
+      "station": "Aswan",
+      "period": "2010-03-15",
+      "Ridge": 5.85029,
+      "ExtraTrees": 5.98412,
+      "MLP": 5.93726
+    },
+    {
+      "actual": 6.97806,
+      "persistence": 6.98278,
+      "station": "Aswan",
+      "period": "2010-03-24",
+      "Ridge": 6.68944,
+      "ExtraTrees": 6.901,
+      "MLP": 6.89081
+    },
+    {
+      "actual": 7.17972,
+      "persistence": 6.97806,
+      "station": "Aswan",
+      "period": "2010-03-25",
+      "Ridge": 6.70321,
+      "ExtraTrees": 6.89617,
+      "MLP": 6.8934
+    },
+    {
+      "actual": 7.06056,
+      "persistence": 7.17972,
+      "station": "Aswan",
+      "period": "2010-03-26",
+      "Ridge": 6.82496,
+      "ExtraTrees": 7.06421,
+      "MLP": 7.03524
+    },
+    {
+      "actual": 7.13722,
+      "persistence": 7.06056,
+      "station": "Aswan",
+      "period": "2010-03-27",
+      "Ridge": 6.77878,
+      "ExtraTrees": 6.98153,
+      "MLP": 6.95918
+    },
+    {
+      "actual": 7.18167,
+      "persistence": 7.13722,
+      "station": "Aswan",
+      "period": "2010-03-28",
+      "Ridge": 6.83504,
+      "ExtraTrees": 6.97691,
+      "MLP": 7.01599
+    },
+    {
+      "actual": 6.72833,
+      "persistence": 7.18167,
+      "station": "Aswan",
+      "period": "2010-03-29",
+      "Ridge": 6.87439,
+      "ExtraTrees": 7.04275,
+      "MLP": 7.05098
+    },
+    {
+      "actual": 6.87861,
+      "persistence": 6.72833,
+      "station": "Aswan",
+      "period": "2010-03-30",
+      "Ridge": 6.65321,
+      "ExtraTrees": 6.5981,
+      "MLP": 6.74835
+    },
+    {
+      "actual": 6.94361,
+      "persistence": 7.68056,
+      "station": "Aswan",
+      "period": "2010-04-02",
+      "Ridge": 7.19927,
+      "ExtraTrees": 7.40071,
+      "MLP": 7.40908
+    },
+    {
+      "actual": 6.89444,
+      "persistence": 6.75361,
+      "station": "Aswan",
+      "period": "2010-04-05",
+      "Ridge": 6.76139,
+      "ExtraTrees": 6.53108,
+      "MLP": 6.79458
+    },
+    {
+      "actual": 7.32639,
+      "persistence": 6.89444,
+      "station": "Aswan",
+      "period": "2010-04-06",
+      "Ridge": 6.85064,
+      "ExtraTrees": 6.74128,
+      "MLP": 6.89595
+    },
+    {
+      "actual": 7.45917,
+      "persistence": 7.32639,
+      "station": "Aswan",
+      "period": "2010-04-07",
+      "Ridge": 7.09215,
+      "ExtraTrees": 7.23555,
+      "MLP": 7.19403
+    },
+    {
+      "actual": 5.28556,
+      "persistence": 7.45917,
+      "station": "Aswan",
+      "period": "2010-04-08",
+      "Ridge": 7.17701,
+      "ExtraTrees": 7.43801,
+      "MLP": 7.2892
+    },
+    {
+      "actual": 7.33472,
+      "persistence": 5.28556,
+      "station": "Aswan",
+      "period": "2010-04-09",
+      "Ridge": 6.05489,
+      "ExtraTrees": 6.7228,
+      "MLP": 6.25997
+    },
+    {
+      "actual": 7.04528,
+      "persistence": 7.33472,
+      "station": "Aswan",
+      "period": "2010-04-10",
+      "Ridge": 7.14236,
+      "ExtraTrees": 7.27632,
+      "MLP": 7.21505
+    },
+    {
+      "actual": 7.0525,
+      "persistence": 7.04528,
+      "station": "Aswan",
+      "period": "2010-04-11",
+      "Ridge": 7.00598,
+      "ExtraTrees": 7.05039,
+      "MLP": 7.02386
+    },
+    {
+      "actual": 6.70444,
+      "persistence": 7.0525,
+      "station": "Aswan",
+      "period": "2010-04-12",
+      "Ridge": 7.02472,
+      "ExtraTrees": 7.00761,
+      "MLP": 7.03393
+    },
+    {
+      "actual": 7.43028,
+      "persistence": 6.70444,
+      "station": "Aswan",
+      "period": "2010-04-13",
+      "Ridge": 6.85745,
+      "ExtraTrees": 6.64789,
+      "MLP": 6.77384
+    },
+    {
+      "actual": 6.95417,
+      "persistence": 6.84889,
+      "station": "Aswan",
+      "period": "2010-04-16",
+      "Ridge": 6.97686,
+      "ExtraTrees": 6.7799,
+      "MLP": 6.89069
+    },
+    {
+      "actual": 7.32028,
+      "persistence": 6.95417,
+      "station": "Aswan",
+      "period": "2010-04-17",
+      "Ridge": 7.0463,
+      "ExtraTrees": 6.85717,
+      "MLP": 6.97318
+    },
+    {
+      "actual": 7.33389,
+      "persistence": 7.32028,
+      "station": "Aswan",
+      "period": "2010-04-18",
+      "Ridge": 7.2521,
+      "ExtraTrees": 7.15617,
+      "MLP": 7.24676
+    },
+    {
+      "actual": 7.56056,
+      "persistence": 7.33389,
+      "station": "Aswan",
+      "period": "2010-04-19",
+      "Ridge": 7.2733,
+      "ExtraTrees": 7.22082,
+      "MLP": 7.26121
+    },
+    {
+      "actual": 7.07167,
+      "persistence": 7.56056,
+      "station": "Aswan",
+      "period": "2010-04-20",
+      "Ridge": 7.40584,
+      "ExtraTrees": 7.35821,
+      "MLP": 7.42018
+    },
+    {
+      "actual": 7.32861,
+      "persistence": 7.07167,
+      "station": "Aswan",
+      "period": "2010-04-21",
+      "Ridge": 7.16379,
+      "ExtraTrees": 7.03844,
+      "MLP": 7.07262
+    },
+    {
+      "actual": 7.80389,
+      "persistence": 7.32861,
+      "station": "Aswan",
+      "period": "2010-04-22",
+      "Ridge": 7.31188,
+      "ExtraTrees": 7.33672,
+      "MLP": 7.27066
+    },
+    {
+      "actual": 7.84111,
+      "persistence": 7.80389,
+      "station": "Aswan",
+      "period": "2010-04-23",
+      "Ridge": 7.57405,
+      "ExtraTrees": 7.44556,
+      "MLP": 7.60532
+    },
+    {
+      "actual": 7.99167,
+      "persistence": 7.84111,
+      "station": "Aswan",
+      "period": "2010-04-24",
+      "Ridge": 7.60684,
+      "ExtraTrees": 7.5118,
+      "MLP": 7.64331
+    },
+    {
+      "actual": 7.96972,
+      "persistence": 7.99167,
+      "station": "Aswan",
+      "period": "2010-04-25",
+      "Ridge": 7.69877,
+      "ExtraTrees": 7.63953,
+      "MLP": 7.77008
+    },
+    {
+      "actual": 7.64556,
+      "persistence": 7.96972,
+      "station": "Aswan",
+      "period": "2010-04-26",
+      "Ridge": 7.70027,
+      "ExtraTrees": 7.64421,
+      "MLP": 7.76176
+    },
+    {
+      "actual": 7.82222,
+      "persistence": 7.64556,
+      "station": "Aswan",
+      "period": "2010-04-27",
+      "Ridge": 7.54345,
+      "ExtraTrees": 7.45503,
+      "MLP": 7.51678
+    },
+    {
+      "actual": 7.48028,
+      "persistence": 7.82222,
+      "station": "Aswan",
+      "period": "2010-04-28",
+      "Ridge": 7.64852,
+      "ExtraTrees": 7.47964,
+      "MLP": 7.66403
+    },
+    {
+      "actual": 4.98833,
+      "persistence": 7.48028,
+      "station": "Aswan",
+      "period": "2010-04-29",
+      "Ridge": 7.48204,
+      "ExtraTrees": 7.34834,
+      "MLP": 7.40537
+    },
+    {
+      "actual": 8.26361,
+      "persistence": 7.01222,
+      "station": "Aswan",
+      "period": "2010-05-02",
+      "Ridge": 7.27335,
+      "ExtraTrees": 6.9339,
+      "MLP": 7.05819
+    },
+    {
+      "actual": 8.00639,
+      "persistence": 8.26361,
+      "station": "Aswan",
+      "period": "2010-05-03",
+      "Ridge": 7.93987,
+      "ExtraTrees": 7.84437,
+      "MLP": 8.0293
+    },
+    {
+      "actual": 7.93583,
+      "persistence": 8.00639,
+      "station": "Aswan",
+      "period": "2010-05-04",
+      "Ridge": 7.81677,
+      "ExtraTrees": 7.6699,
+      "MLP": 7.86168
+    },
+    {
+      "actual": 7.83972,
+      "persistence": 7.93583,
+      "station": "Aswan",
+      "period": "2010-05-05",
+      "Ridge": 7.79114,
+      "ExtraTrees": 7.67442,
+      "MLP": 7.81531
+    },
+    {
+      "actual": 8.13083,
+      "persistence": 7.83972,
+      "station": "Aswan",
+      "period": "2010-05-06",
+      "Ridge": 7.75194,
+      "ExtraTrees": 7.58658,
+      "MLP": 7.74892
+    },
+    {
+      "actual": 8.00472,
+      "persistence": 8.13083,
+      "station": "Aswan",
+      "period": "2010-05-07",
+      "Ridge": 7.91515,
+      "ExtraTrees": 7.72372,
+      "MLP": 7.96228
+    },
+    {
+      "actual": 7.77556,
+      "persistence": 8.00472,
+      "station": "Aswan",
+      "period": "2010-05-08",
+      "Ridge": 7.85983,
+      "ExtraTrees": 7.63104,
+      "MLP": 7.88551
+    },
+    {
+      "actual": 7.53806,
+      "persistence": 7.77556,
+      "station": "Aswan",
+      "period": "2010-05-09",
+      "Ridge": 7.75037,
+      "ExtraTrees": 7.40996,
+      "MLP": 7.72219
+    },
+    {
+      "actual": 7.18806,
+      "persistence": 7.53806,
+      "station": "Aswan",
+      "period": "2010-05-10",
+      "Ridge": 7.63633,
+      "ExtraTrees": 7.33378,
+      "MLP": 7.52373
+    },
+    {
+      "actual": 8.01222,
+      "persistence": 7.18806,
+      "station": "Aswan",
+      "period": "2010-05-11",
+      "Ridge": 7.4632,
+      "ExtraTrees": 6.8698,
+      "MLP": 7.22795
+    },
+    {
+      "actual": 8.17306,
+      "persistence": 8.01222,
+      "station": "Aswan",
+      "period": "2010-05-12",
+      "Ridge": 7.90427,
+      "ExtraTrees": 7.82783,
+      "MLP": 7.90753
+    },
+    {
+      "actual": 8.1575,
+      "persistence": 8.17306,
+      "station": "Aswan",
+      "period": "2010-05-13",
+      "Ridge": 7.998,
+      "ExtraTrees": 8.01164,
+      "MLP": 8.01525
+    },
+    {
+      "actual": 8.27194,
+      "persistence": 8.1575,
+      "station": "Aswan",
+      "period": "2010-05-14",
+      "Ridge": 7.9992,
+      "ExtraTrees": 8.04025,
+      "MLP": 8.00928
+    },
+    {
+      "actual": 7.79417,
+      "persistence": 8.27194,
+      "station": "Aswan",
+      "period": "2010-05-15",
+      "Ridge": 8.0682,
+      "ExtraTrees": 8.18757,
+      "MLP": 8.08698
+    },
+    {
+      "actual": 7.91528,
+      "persistence": 7.79417,
+      "station": "Aswan",
+      "period": "2010-05-16",
+      "Ridge": 7.82706,
+      "ExtraTrees": 7.83345,
+      "MLP": 7.77061
+    },
+    {
+      "actual": 7.85472,
+      "persistence": 7.91528,
+      "station": "Aswan",
+      "period": "2010-05-17",
+      "Ridge": 7.89907,
+      "ExtraTrees": 7.95129,
+      "MLP": 7.86105
+    },
+    {
+      "actual": 7.68028,
+      "persistence": 7.85472,
+      "station": "Aswan",
+      "period": "2010-05-18",
+      "Ridge": 7.87578,
+      "ExtraTrees": 7.94851,
+      "MLP": 7.81951
+    },
+    {
+      "actual": 7.44806,
+      "persistence": 7.68028,
+      "station": "Aswan",
+      "period": "2010-05-19",
+      "Ridge": 7.79266,
+      "ExtraTrees": 7.65644,
+      "MLP": 7.69522
+    },
+    {
+      "actual": 8.14222,
+      "persistence": 7.44806,
+      "station": "Aswan",
+      "period": "2010-05-20",
+      "Ridge": 7.67905,
+      "ExtraTrees": 7.49042,
+      "MLP": 7.51768
+    },
+    {
+      "actual": 8.00444,
+      "persistence": 8.14222,
+      "station": "Aswan",
+      "period": "2010-05-21",
+      "Ridge": 8.04996,
+      "ExtraTrees": 7.97709,
+      "MLP": 8.02511
+    },
+    {
+      "actual": 7.66833,
+      "persistence": 8.00444,
+      "station": "Aswan",
+      "period": "2010-05-22",
+      "Ridge": 7.98527,
+      "ExtraTrees": 8.0102,
+      "MLP": 7.93782
+    },
+    {
+      "actual": 7.26694,
+      "persistence": 7.66833,
+      "station": "Aswan",
+      "period": "2010-05-23",
+      "Ridge": 7.81656,
+      "ExtraTrees": 7.63037,
+      "MLP": 7.69602
+    },
+    {
+      "actual": 7.63806,
+      "persistence": 7.26694,
+      "station": "Aswan",
+      "period": "2010-05-24",
+      "Ridge": 7.61343,
+      "ExtraTrees": 7.32397,
+      "MLP": 7.39001
+    },
+    {
+      "actual": 7.95667,
+      "persistence": 7.63806,
+      "station": "Aswan",
+      "period": "2010-05-25",
+      "Ridge": 7.81428,
+      "ExtraTrees": 7.56385,
+      "MLP": 7.67861
+    },
+    {
+      "actual": 7.96972,
+      "persistence": 7.95667,
+      "station": "Aswan",
+      "period": "2010-05-26",
+      "Ridge": 7.9874,
+      "ExtraTrees": 8.03714,
+      "MLP": 7.91028
+    },
+    {
+      "actual": 6.49278,
+      "persistence": 7.96972,
+      "station": "Aswan",
+      "period": "2010-05-27",
+      "Ridge": 8.00037,
+      "ExtraTrees": 8.0496,
+      "MLP": 7.92125
+    },
+    {
+      "actual": 6.78861,
+      "persistence": 6.49278,
+      "station": "Aswan",
+      "period": "2010-05-28",
+      "Ridge": 7.23339,
+      "ExtraTrees": 7.27334,
+      "MLP": 6.76063
+    },
+    {
+      "actual": 8.31778,
+      "persistence": 6.78861,
+      "station": "Aswan",
+      "period": "2010-05-29",
+      "Ridge": 7.3938,
+      "ExtraTrees": 7.27964,
+      "MLP": 7.01379
+    },
+    {
+      "actual": 8.24972,
+      "persistence": 8.31778,
+      "station": "Aswan",
+      "period": "2010-05-30",
+      "Ridge": 8.19933,
+      "ExtraTrees": 8.23431,
+      "MLP": 8.15897
+    },
+    {
+      "actual": 8.07333,
+      "persistence": 8.1575,
+      "station": "Aswan",
+      "period": "2010-06-16",
+      "Ridge": 8.16468,
+      "ExtraTrees": 8.1239,
+      "MLP": 8.04975
+    },
+    {
+      "actual": 7.84639,
+      "persistence": 8.07333,
+      "station": "Aswan",
+      "period": "2010-06-17",
+      "Ridge": 8.12102,
+      "ExtraTrees": 8.03728,
+      "MLP": 7.98842
+    },
+    {
+      "actual": 7.77806,
+      "persistence": 7.84639,
+      "station": "Aswan",
+      "period": "2010-06-18",
+      "Ridge": 8.00238,
+      "ExtraTrees": 7.80632,
+      "MLP": 7.82359
+    },
+    {
+      "actual": 8.02917,
+      "persistence": 7.77806,
+      "station": "Aswan",
+      "period": "2010-06-19",
+      "Ridge": 7.96645,
+      "ExtraTrees": 7.78427,
+      "MLP": 7.77567
+    },
+    {
+      "actual": 7.72806,
+      "persistence": 8.02917,
+      "station": "Aswan",
+      "period": "2010-06-20",
+      "Ridge": 8.0974,
+      "ExtraTrees": 7.94665,
+      "MLP": 7.94109
+    },
+    {
+      "actual": 7.88972,
+      "persistence": 7.72806,
+      "station": "Aswan",
+      "period": "2010-06-21",
+      "Ridge": 7.93911,
+      "ExtraTrees": 7.75385,
+      "MLP": 7.7376
+    },
+    {
+      "actual": 7.90556,
+      "persistence": 7.88972,
+      "station": "Aswan",
+      "period": "2010-06-22",
+      "Ridge": 8.02269,
+      "ExtraTrees": 7.72386,
+      "MLP": 7.84319
+    },
+    {
+      "actual": 7.99444,
+      "persistence": 7.90556,
+      "station": "Aswan",
+      "period": "2010-06-23",
+      "Ridge": 8.02969,
+      "ExtraTrees": 7.71576,
+      "MLP": 7.85132
+    },
+    {
+      "actual": 7.75389,
+      "persistence": 7.99444,
+      "station": "Aswan",
+      "period": "2010-06-24",
+      "Ridge": 8.07463,
+      "ExtraTrees": 7.90411,
+      "MLP": 7.90821
+    },
+    {
+      "actual": 8.10917,
+      "persistence": 8.25583,
+      "station": "Aswan",
+      "period": "2010-06-28",
+      "Ridge": 8.20233,
+      "ExtraTrees": 8.24478,
+      "MLP": 8.04456
+    },
+    {
+      "actual": 8.06389,
+      "persistence": 8.10917,
+      "station": "Aswan",
+      "period": "2010-06-29",
+      "Ridge": 8.12262,
+      "ExtraTrees": 7.9771,
+      "MLP": 7.9586
+    },
+    {
+      "actual": 7.87306,
+      "persistence": 8.06389,
+      "station": "Aswan",
+      "period": "2010-06-30",
+      "Ridge": 8.09569,
+      "ExtraTrees": 7.9001,
+      "MLP": 7.92897
+    },
+    {
+      "actual": 8.07722,
+      "persistence": 7.87306,
+      "station": "Aswan",
+      "period": "2010-07-01",
+      "Ridge": 7.99232,
+      "ExtraTrees": 7.74588,
+      "MLP": 7.80865
+    },
+    {
+      "actual": 7.75611,
+      "persistence": 7.93278,
+      "station": "Aswan",
+      "period": "2010-07-05",
+      "Ridge": 8.00679,
+      "ExtraTrees": 7.76705,
+      "MLP": 7.83223
+    },
+    {
+      "actual": 7.8725,
+      "persistence": 7.75611,
+      "station": "Aswan",
+      "period": "2010-07-06",
+      "Ridge": 7.90947,
+      "ExtraTrees": 7.82056,
+      "MLP": 7.71626
+    },
+    {
+      "actual": 7.74694,
+      "persistence": 7.8725,
+      "station": "Aswan",
+      "period": "2010-07-07",
+      "Ridge": 7.96524,
+      "ExtraTrees": 7.81303,
+      "MLP": 7.78842
+    },
+    {
+      "actual": 7.73861,
+      "persistence": 7.74694,
+      "station": "Aswan",
+      "period": "2010-07-08",
+      "Ridge": 7.89413,
+      "ExtraTrees": 7.83563,
+      "MLP": 7.70421
+    },
+    {
+      "actual": 7.46944,
+      "persistence": 7.73861,
+      "station": "Aswan",
+      "period": "2010-07-09",
+      "Ridge": 7.88411,
+      "ExtraTrees": 7.81669,
+      "MLP": 7.69564
+    },
+    {
+      "actual": 7.41861,
+      "persistence": 7.46944,
+      "station": "Aswan",
+      "period": "2010-07-10",
+      "Ridge": 7.73733,
+      "ExtraTrees": 7.57419,
+      "MLP": 7.51281
+    },
+    {
+      "actual": 6.80972,
+      "persistence": 7.41861,
+      "station": "Aswan",
+      "period": "2010-07-11",
+      "Ridge": 7.70453,
+      "ExtraTrees": 7.55152,
+      "MLP": 7.47761
+    },
+    {
+      "actual": 6.69917,
+      "persistence": 6.80972,
+      "station": "Aswan",
+      "period": "2010-07-12",
+      "Ridge": 7.37946,
+      "ExtraTrees": 7.14325,
+      "MLP": 7.0998
+    },
+    {
+      "actual": 6.28861,
+      "persistence": 6.69917,
+      "station": "Aswan",
+      "period": "2010-07-13",
+      "Ridge": 7.3149,
+      "ExtraTrees": 7.13621,
+      "MLP": 7.03577
+    },
+    {
+      "actual": 6.76917,
+      "persistence": 6.28861,
+      "station": "Aswan",
+      "period": "2010-07-14",
+      "Ridge": 7.09311,
+      "ExtraTrees": 7.16849,
+      "MLP": 6.85589
+    },
+    {
+      "actual": 3.21806,
+      "persistence": 6.76917,
+      "station": "Aswan",
+      "period": "2010-07-15",
+      "Ridge": 7.33736,
+      "ExtraTrees": 7.17316,
+      "MLP": 7.07442
+    },
+    {
+      "actual": 4.58778,
+      "persistence": 3.21806,
+      "station": "Aswan",
+      "period": "2010-07-16",
+      "Ridge": 5.47167,
+      "ExtraTrees": 6.99426,
+      "MLP": 7.16517
+    },
+    {
+      "actual": 5.75528,
+      "persistence": 4.58778,
+      "station": "Aswan",
+      "period": "2010-07-17",
+      "Ridge": 6.1807,
+      "ExtraTrees": 6.91544,
+      "MLP": 7.07339
+    },
+    {
+      "actual": 6.35417,
+      "persistence": 5.75528,
+      "station": "Aswan",
+      "period": "2010-07-18",
+      "Ridge": 6.78366,
+      "ExtraTrees": 6.95858,
+      "MLP": 6.85385
+    },
+    {
+      "actual": 7.24417,
+      "persistence": 6.35417,
+      "station": "Aswan",
+      "period": "2010-07-19",
+      "Ridge": 7.08884,
+      "ExtraTrees": 7.20592,
+      "MLP": 6.83881
+    },
+    {
+      "actual": 7.28417,
+      "persistence": 7.24417,
+      "station": "Aswan",
+      "period": "2010-07-20",
+      "Ridge": 7.54612,
+      "ExtraTrees": 7.27343,
+      "MLP": 7.34422
+    },
+    {
+      "actual": 7.11222,
+      "persistence": 7.28417,
+      "station": "Aswan",
+      "period": "2010-07-21",
+      "Ridge": 7.55836,
+      "ExtraTrees": 7.28306,
+      "MLP": 7.36637
+    },
+    {
+      "actual": 7.83972,
+      "persistence": 7.11222,
+      "station": "Aswan",
+      "period": "2010-07-22",
+      "Ridge": 7.45946,
+      "ExtraTrees": 7.18706,
+      "MLP": 7.25605
+    },
+    {
+      "actual": 7.70833,
+      "persistence": 7.83972,
+      "station": "Aswan",
+      "period": "2010-07-23",
+      "Ridge": 7.83099,
+      "ExtraTrees": 7.76663,
+      "MLP": 7.67847
+    },
+    {
+      "actual": 7.81306,
+      "persistence": 7.70833,
+      "station": "Aswan",
+      "period": "2010-07-24",
+      "Ridge": 7.75285,
+      "ExtraTrees": 7.76747,
+      "MLP": 7.60582
+    },
+    {
+      "actual": 7.80333,
+      "persistence": 7.81306,
+      "station": "Aswan",
+      "period": "2010-07-25",
+      "Ridge": 7.79803,
+      "ExtraTrees": 7.77192,
+      "MLP": 7.65729
+    },
+    {
+      "actual": 7.67861,
+      "persistence": 7.80333,
+      "station": "Aswan",
+      "period": "2010-07-26",
+      "Ridge": 7.7831,
+      "ExtraTrees": 7.75248,
+      "MLP": 7.64851
+    },
+    {
+      "actual": 7.67889,
+      "persistence": 7.67861,
+      "station": "Aswan",
+      "period": "2010-07-27",
+      "Ridge": 7.70777,
+      "ExtraTrees": 7.73118,
+      "MLP": 7.57918
+    },
+    {
+      "actual": 7.26444,
+      "persistence": 7.67889,
+      "station": "Aswan",
+      "period": "2010-07-28",
+      "Ridge": 7.69763,
+      "ExtraTrees": 7.69208,
+      "MLP": 7.57554
+    },
+    {
+      "actual": 7.72028,
+      "persistence": 7.26444,
+      "station": "Aswan",
+      "period": "2010-07-29",
+      "Ridge": 7.47026,
+      "ExtraTrees": 7.32399,
+      "MLP": 7.35372
+    },
+    {
+      "actual": 7.72139,
+      "persistence": 7.72028,
+      "station": "Aswan",
+      "period": "2010-07-30",
+      "Ridge": 7.69807,
+      "ExtraTrees": 7.5978,
+      "MLP": 7.58956
+    },
+    {
+      "actual": 7.54194,
+      "persistence": 7.16306,
+      "station": "Aswan",
+      "period": "2010-08-02",
+      "Ridge": 7.37309,
+      "ExtraTrees": 7.30646,
+      "MLP": 7.28895
+    },
+    {
+      "actual": 7.80917,
+      "persistence": 7.54194,
+      "station": "Aswan",
+      "period": "2010-08-03",
+      "Ridge": 7.55982,
+      "ExtraTrees": 7.52732,
+      "MLP": 7.47961
+    },
+    {
+      "actual": 7.59167,
+      "persistence": 7.80917,
+      "station": "Aswan",
+      "period": "2010-08-04",
+      "Ridge": 7.68791,
+      "ExtraTrees": 7.66282,
+      "MLP": 7.61467
+    },
+    {
+      "actual": 5.53222,
+      "persistence": 7.59167,
+      "station": "Aswan",
+      "period": "2010-08-05",
+      "Ridge": 7.56217,
+      "ExtraTrees": 7.46105,
+      "MLP": 7.49738
+    },
+    {
+      "actual": 5.46694,
+      "persistence": 5.53222,
+      "station": "Aswan",
+      "period": "2010-08-06",
+      "Ridge": 6.47239,
+      "ExtraTrees": 6.84123,
+      "MLP": 6.67956
+    },
+    {
+      "actual": 6.52694,
+      "persistence": 5.46694,
+      "station": "Aswan",
+      "period": "2010-08-07",
+      "Ridge": 6.42593,
+      "ExtraTrees": 6.8443,
+      "MLP": 6.66781
+    },
+    {
+      "actual": 7.05694,
+      "persistence": 6.52694,
+      "station": "Aswan",
+      "period": "2010-08-08",
+      "Ridge": 6.96811,
+      "ExtraTrees": 7.07479,
+      "MLP": 6.83467
+    },
+    {
+      "actual": 7.26972,
+      "persistence": 7.05694,
+      "station": "Aswan",
+      "period": "2010-08-09",
+      "Ridge": 7.23278,
+      "ExtraTrees": 7.13042,
+      "MLP": 7.17586
+    },
+    {
+      "actual": 7.325,
+      "persistence": 7.26972,
+      "station": "Aswan",
+      "period": "2010-08-10",
+      "Ridge": 7.33128,
+      "ExtraTrees": 7.10929,
+      "MLP": 7.3094
+    },
+    {
+      "actual": 6.87167,
+      "persistence": 7.325,
+      "station": "Aswan",
+      "period": "2010-08-11",
+      "Ridge": 7.3472,
+      "ExtraTrees": 7.09837,
+      "MLP": 7.33167
+    },
+    {
+      "actual": 6.80528,
+      "persistence": 6.87167,
+      "station": "Aswan",
+      "period": "2010-08-12",
+      "Ridge": 7.09679,
+      "ExtraTrees": 7.02743,
+      "MLP": 7.02229
+    },
+    {
+      "actual": 6.8475,
+      "persistence": 6.80528,
+      "station": "Aswan",
+      "period": "2010-08-13",
+      "Ridge": 7.04871,
+      "ExtraTrees": 6.95204,
+      "MLP": 6.97585
+    },
+    {
+      "actual": 6.87056,
+      "persistence": 6.8475,
+      "station": "Aswan",
+      "period": "2010-08-14",
+      "Ridge": 7.0573,
+      "ExtraTrees": 6.97428,
+      "MLP": 6.99154
+    },
+    {
+      "actual": 6.71667,
+      "persistence": 6.87056,
+      "station": "Aswan",
+      "period": "2010-08-15",
+      "Ridge": 7.0557,
+      "ExtraTrees": 6.94364,
+      "MLP": 6.99662
+    },
+    {
+      "actual": 6.68556,
+      "persistence": 6.71667,
+      "station": "Aswan",
+      "period": "2010-08-16",
+      "Ridge": 6.96136,
+      "ExtraTrees": 6.80151,
+      "MLP": 6.904
+    },
+    {
+      "actual": 6.84972,
+      "persistence": 6.68556,
+      "station": "Aswan",
+      "period": "2010-08-17",
+      "Ridge": 6.93112,
+      "ExtraTrees": 6.7091,
+      "MLP": 6.87908
+    },
+    {
+      "actual": 6.96111,
+      "persistence": 6.84972,
+      "station": "Aswan",
+      "period": "2010-08-18",
+      "Ridge": 7.00292,
+      "ExtraTrees": 6.87813,
+      "MLP": 6.95926
+    },
+    {
+      "actual": 6.82528,
+      "persistence": 6.96111,
+      "station": "Aswan",
+      "period": "2010-08-19",
+      "Ridge": 7.04696,
+      "ExtraTrees": 6.82634,
+      "MLP": 7.01578
+    },
+    {
+      "actual": 6.80083,
+      "persistence": 6.82528,
+      "station": "Aswan",
+      "period": "2010-08-20",
+      "Ridge": 6.9615,
+      "ExtraTrees": 6.81148,
+      "MLP": 6.92813
+    },
+    {
+      "actual": 6.58083,
+      "persistence": 6.80083,
+      "station": "Aswan",
+      "period": "2010-08-21",
+      "Ridge": 6.9342,
+      "ExtraTrees": 6.73647,
+      "MLP": 6.90541
+    },
+    {
+      "actual": 6.74056,
+      "persistence": 6.58083,
+      "station": "Aswan",
+      "period": "2010-08-22",
+      "Ridge": 6.80444,
+      "ExtraTrees": 6.62978,
+      "MLP": 6.77079
+    },
+    {
+      "actual": 6.71611,
+      "persistence": 6.74056,
+      "station": "Aswan",
+      "period": "2010-08-23",
+      "Ridge": 6.87326,
+      "ExtraTrees": 6.71741,
+      "MLP": 6.85333
+    },
+    {
+      "actual": 6.73139,
+      "persistence": 6.71611,
+      "station": "Aswan",
+      "period": "2010-08-24",
+      "Ridge": 6.84559,
+      "ExtraTrees": 6.6885,
+      "MLP": 6.82483
+    },
+    {
+      "actual": 6.82556,
+      "persistence": 6.73139,
+      "station": "Aswan",
+      "period": "2010-08-25",
+      "Ridge": 6.83859,
+      "ExtraTrees": 6.68568,
+      "MLP": 6.82146
+    },
+    {
+      "actual": 6.93417,
+      "persistence": 6.82556,
+      "station": "Aswan",
+      "period": "2010-08-26",
+      "Ridge": 6.87277,
+      "ExtraTrees": 6.83336,
+      "MLP": 6.87142
+    },
+    {
+      "actual": 6.91972,
+      "persistence": 6.93417,
+      "station": "Aswan",
+      "period": "2010-08-27",
+      "Ridge": 6.9144,
+      "ExtraTrees": 6.81202,
+      "MLP": 6.93115
+    },
+    {
+      "actual": 6.68861,
+      "persistence": 6.76028,
+      "station": "Aswan",
+      "period": "2010-08-30",
+      "Ridge": 6.7772,
+      "ExtraTrees": 6.7354,
+      "MLP": 6.77455
+    },
+    {
+      "actual": 6.8475,
+      "persistence": 6.68861,
+      "station": "Aswan",
+      "period": "2010-08-31",
+      "Ridge": 6.72412,
+      "ExtraTrees": 6.65384,
+      "MLP": 6.71727
+    },
+    {
+      "actual": 7.05194,
+      "persistence": 6.8475,
+      "station": "Aswan",
+      "period": "2010-09-01",
+      "Ridge": 6.7916,
+      "ExtraTrees": 6.86637,
+      "MLP": 6.80895
+    },
+    {
+      "actual": 7.07139,
+      "persistence": 7.05194,
+      "station": "Aswan",
+      "period": "2010-09-02",
+      "Ridge": 6.88285,
+      "ExtraTrees": 6.9733,
+      "MLP": 6.93008
+    },
+    {
+      "actual": 7.08083,
+      "persistence": 7.07139,
+      "station": "Aswan",
+      "period": "2010-09-03",
+      "Ridge": 6.87721,
+      "ExtraTrees": 6.98988,
+      "MLP": 6.93174
+    },
+    {
+      "actual": 6.9525,
+      "persistence": 7.08083,
+      "station": "Aswan",
+      "period": "2010-09-04",
+      "Ridge": 6.86627,
+      "ExtraTrees": 6.99121,
+      "MLP": 6.92697
+    },
+    {
+      "actual": 6.66972,
+      "persistence": 6.9525,
+      "station": "Aswan",
+      "period": "2010-09-05",
+      "Ridge": 6.78318,
+      "ExtraTrees": 6.94084,
+      "MLP": 6.83562
+    },
+    {
+      "actual": 6.91222,
+      "persistence": 6.66972,
+      "station": "Aswan",
+      "period": "2010-09-06",
+      "Ridge": 6.6192,
+      "ExtraTrees": 6.64728,
+      "MLP": 6.63611
+    },
+    {
+      "actual": 6.89333,
+      "persistence": 6.91222,
+      "station": "Aswan",
+      "period": "2010-09-07",
+      "Ridge": 6.73004,
+      "ExtraTrees": 6.87842,
+      "MLP": 6.79104
+    },
+    {
+      "actual": 6.68806,
+      "persistence": 6.89333,
+      "station": "Aswan",
+      "period": "2010-09-08",
+      "Ridge": 6.70406,
+      "ExtraTrees": 6.87362,
+      "MLP": 6.76356
+    },
+    {
+      "actual": 6.68583,
+      "persistence": 6.68806,
+      "station": "Aswan",
+      "period": "2010-09-09",
+      "Ridge": 6.58049,
+      "ExtraTrees": 6.62383,
+      "MLP": 6.60522
+    },
+    {
+      "actual": 6.18472,
+      "persistence": 6.63583,
+      "station": "Aswan",
+      "period": "2010-09-13",
+      "Ridge": 6.48822,
+      "ExtraTrees": 6.46879,
+      "MLP": 6.51163
+    },
+    {
+      "actual": 6.39778,
+      "persistence": 6.18472,
+      "station": "Aswan",
+      "period": "2010-09-14",
+      "Ridge": 6.23587,
+      "ExtraTrees": 6.19485,
+      "MLP": 6.27602
+    },
+    {
+      "actual": 6.66083,
+      "persistence": 6.39778,
+      "station": "Aswan",
+      "period": "2010-09-15",
+      "Ridge": 6.33104,
+      "ExtraTrees": 6.30944,
+      "MLP": 6.33332
+    },
+    {
+      "actual": 6.65944,
+      "persistence": 6.66083,
+      "station": "Aswan",
+      "period": "2010-09-16",
+      "Ridge": 6.45237,
+      "ExtraTrees": 6.53996,
+      "MLP": 6.48756
+    },
+    {
+      "actual": 6.26667,
+      "persistence": 6.65944,
+      "station": "Aswan",
+      "period": "2010-09-17",
+      "Ridge": 6.43531,
+      "ExtraTrees": 6.53464,
+      "MLP": 6.47296
+    },
+    {
+      "actual": 6.27139,
+      "persistence": 6.26667,
+      "station": "Aswan",
+      "period": "2010-09-18",
+      "Ridge": 6.21345,
+      "ExtraTrees": 6.29392,
+      "MLP": 6.26025
+    },
+    {
+      "actual": 6.1625,
+      "persistence": 6.27139,
+      "station": "Aswan",
+      "period": "2010-09-19",
+      "Ridge": 6.19959,
+      "ExtraTrees": 6.28847,
+      "MLP": 6.25138
+    },
+    {
+      "actual": 6.00889,
+      "persistence": 6.1625,
+      "station": "Aswan",
+      "period": "2010-09-20",
+      "Ridge": 6.12629,
+      "ExtraTrees": 6.23096,
+      "MLP": 6.1996
+    },
+    {
+      "actual": 5.90278,
+      "persistence": 6.00889,
+      "station": "Aswan",
+      "period": "2010-09-21",
+      "Ridge": 6.02961,
+      "ExtraTrees": 6.0876,
+      "MLP": 6.10826
+    },
+    {
+      "actual": 3.0875,
+      "persistence": 5.90278,
+      "station": "Aswan",
+      "period": "2010-09-22",
+      "Ridge": 5.9578,
+      "ExtraTrees": 6.03848,
+      "MLP": 6.0388
+    },
+    {
+      "actual": 5.73417,
+      "persistence": 3.0875,
+      "station": "Aswan",
+      "period": "2010-09-23",
+      "Ridge": 4.46835,
+      "ExtraTrees": 5.85573,
+      "MLP": 5.4457
+    },
+    {
+      "actual": 5.72889,
+      "persistence": 5.73417,
+      "station": "Aswan",
+      "period": "2010-09-24",
+      "Ridge": 5.83707,
+      "ExtraTrees": 5.92899,
+      "MLP": 5.93533
+    },
+    {
+      "actual": 5.80278,
+      "persistence": 5.72889,
+      "station": "Aswan",
+      "period": "2010-09-25",
+      "Ridge": 5.8181,
+      "ExtraTrees": 5.91282,
+      "MLP": 5.91113
+    },
+    {
+      "actual": 5.71306,
+      "persistence": 5.80278,
+      "station": "Aswan",
+      "period": "2010-09-26",
+      "Ridge": 5.8406,
+      "ExtraTrees": 5.89807,
+      "MLP": 5.91776
+    },
+    {
+      "actual": 5.64861,
+      "persistence": 5.71306,
+      "station": "Aswan",
+      "period": "2010-09-27",
+      "Ridge": 5.77753,
+      "ExtraTrees": 5.83746,
+      "MLP": 5.86254
+    },
+    {
+      "actual": 6.08778,
+      "persistence": 5.64861,
+      "station": "Aswan",
+      "period": "2010-09-28",
+      "Ridge": 5.72773,
+      "ExtraTrees": 5.70485,
+      "MLP": 5.81692
+    },
+    {
+      "actual": 6.095,
+      "persistence": 6.08778,
+      "station": "Aswan",
+      "period": "2010-09-29",
+      "Ridge": 5.94151,
+      "ExtraTrees": 5.98214,
+      "MLP": 5.98046
+    },
+    {
+      "actual": 6.03944,
+      "persistence": 6.095,
+      "station": "Aswan",
+      "period": "2010-09-30",
+      "Ridge": 5.92932,
+      "ExtraTrees": 5.98665,
+      "MLP": 5.96305
+    },
+    {
+      "actual": 6.22639,
+      "persistence": 6.03944,
+      "station": "Aswan",
+      "period": "2010-10-01",
+      "Ridge": 5.88435,
+      "ExtraTrees": 5.93562,
+      "MLP": 5.91661
+    },
+    {
+      "actual": 5.77278,
+      "persistence": 5.79222,
+      "station": "Aswan",
+      "period": "2010-10-04",
+      "Ridge": 5.70768,
+      "ExtraTrees": 5.78946,
+      "MLP": 5.74988
+    },
+    {
+      "actual": 5.71667,
+      "persistence": 5.77278,
+      "station": "Aswan",
+      "period": "2010-10-05",
+      "Ridge": 5.68189,
+      "ExtraTrees": 5.78736,
+      "MLP": 5.72271
+    },
+    {
+      "actual": 5.86806,
+      "persistence": 5.71667,
+      "station": "Aswan",
+      "period": "2010-10-06",
+      "Ridge": 5.637,
+      "ExtraTrees": 5.70252,
+      "MLP": 5.68169
+    },
+    {
+      "actual": 5.59361,
+      "persistence": 5.86806,
+      "station": "Aswan",
+      "period": "2010-10-07",
+      "Ridge": 5.70077,
+      "ExtraTrees": 5.72868,
+      "MLP": 5.72178
+    },
+    {
+      "actual": 5.88639,
+      "persistence": 5.59361,
+      "station": "Aswan",
+      "period": "2010-10-08",
+      "Ridge": 5.54182,
+      "ExtraTrees": 5.51143,
+      "MLP": 5.59821
+    },
+    {
+      "actual": 6.02611,
+      "persistence": 5.88639,
+      "station": "Aswan",
+      "period": "2010-10-09",
+      "Ridge": 5.67977,
+      "ExtraTrees": 5.73132,
+      "MLP": 5.70284
+    },
+    {
+      "actual": 5.9975,
+      "persistence": 6.02611,
+      "station": "Aswan",
+      "period": "2010-10-10",
+      "Ridge": 5.73774,
+      "ExtraTrees": 5.82616,
+      "MLP": 5.75989
+    },
+    {
+      "actual": 5.86694,
+      "persistence": 5.9975,
+      "station": "Aswan",
+      "period": "2010-10-11",
+      "Ridge": 5.70773,
+      "ExtraTrees": 5.77903,
+      "MLP": 5.73122
+    },
+    {
+      "actual": 5.94778,
+      "persistence": 5.86694,
+      "station": "Aswan",
+      "period": "2010-10-12",
+      "Ridge": 5.62449,
+      "ExtraTrees": 5.64893,
+      "MLP": 5.65445
+    },
+    {
+      "actual": 5.79056,
+      "persistence": 5.94778,
+      "station": "Aswan",
+      "period": "2010-10-13",
+      "Ridge": 5.65198,
+      "ExtraTrees": 5.74652,
+      "MLP": 5.6783
+    },
+    {
+      "actual": 5.41806,
+      "persistence": 5.79056,
+      "station": "Aswan",
+      "period": "2010-10-14",
+      "Ridge": 5.55502,
+      "ExtraTrees": 5.61065,
+      "MLP": 5.5964
+    },
+    {
+      "actual": 5.48806,
+      "persistence": 5.41806,
+      "station": "Aswan",
+      "period": "2010-10-15",
+      "Ridge": 5.34553,
+      "ExtraTrees": 5.36666,
+      "MLP": 5.42703
+    },
+    {
+      "actual": 5.39722,
+      "persistence": 5.48806,
+      "station": "Aswan",
+      "period": "2010-10-16",
+      "Ridge": 5.36773,
+      "ExtraTrees": 5.4417,
+      "MLP": 5.44496
+    },
+    {
+      "actual": 5.35778,
+      "persistence": 5.39722,
+      "station": "Aswan",
+      "period": "2010-10-17",
+      "Ridge": 5.30589,
+      "ExtraTrees": 5.39106,
+      "MLP": 5.39504
+    },
+    {
+      "actual": 5.51778,
+      "persistence": 5.35778,
+      "station": "Aswan",
+      "period": "2010-10-18",
+      "Ridge": 5.27109,
+      "ExtraTrees": 5.36208,
+      "MLP": 5.36703
+    },
+    {
+      "actual": 5.53139,
+      "persistence": 5.51778,
+      "station": "Aswan",
+      "period": "2010-10-19",
+      "Ridge": 5.34079,
+      "ExtraTrees": 5.48464,
+      "MLP": 5.42354
+    },
+    {
+      "actual": 5.4075,
+      "persistence": 5.53139,
+      "station": "Aswan",
+      "period": "2010-10-20",
+      "Ridge": 5.33404,
+      "ExtraTrees": 5.47509,
+      "MLP": 5.41832
+    },
+    {
+      "actual": 5.43528,
+      "persistence": 5.4075,
+      "station": "Aswan",
+      "period": "2010-10-21",
+      "Ridge": 5.25548,
+      "ExtraTrees": 5.42295,
+      "MLP": 5.35514
+    },
+    {
+      "actual": 5.30306,
+      "persistence": 5.43528,
+      "station": "Aswan",
+      "period": "2010-10-22",
+      "Ridge": 5.25645,
+      "ExtraTrees": 5.4135,
+      "MLP": 5.35628
+    },
+    {
+      "actual": 5.46139,
+      "persistence": 5.30306,
+      "station": "Aswan",
+      "period": "2010-10-23",
+      "Ridge": 5.17385,
+      "ExtraTrees": 5.28485,
+      "MLP": 5.28995
+    },
+    {
+      "actual": 5.1325,
+      "persistence": 5.14833,
+      "station": "Aswan",
+      "period": "2010-10-29",
+      "Ridge": 5.01595,
+      "ExtraTrees": 5.0469,
+      "MLP": 5.11938
+    },
+    {
+      "actual": 5.04194,
+      "persistence": 5.1325,
+      "station": "Aswan",
+      "period": "2010-10-30",
+      "Ridge": 4.99547,
+      "ExtraTrees": 4.99793,
+      "MLP": 5.0953
+    },
+    {
+      "actual": 5.2575,
+      "persistence": 5.22806,
+      "station": "Aswan",
+      "period": "2010-11-02",
+      "Ridge": 5.01003,
+      "ExtraTrees": 5.18438,
+      "MLP": 5.11135
+    },
+    {
+      "actual": 4.89778,
+      "persistence": 5.2575,
+      "station": "Aswan",
+      "period": "2010-11-03",
+      "Ridge": 5.01401,
+      "ExtraTrees": 5.22075,
+      "MLP": 5.11552
+    },
+    {
+      "actual": 4.91333,
+      "persistence": 4.89778,
+      "station": "Aswan",
+      "period": "2010-11-04",
+      "Ridge": 4.81456,
+      "ExtraTrees": 4.72232,
+      "MLP": 4.89042
+    },
+    {
+      "actual": 4.74361,
+      "persistence": 5.04278,
+      "station": "Aswan",
+      "period": "2010-11-10",
+      "Ridge": 4.82756,
+      "ExtraTrees": 4.95226,
+      "MLP": 4.88359
+    },
+    {
+      "actual": 4.78639,
+      "persistence": 4.9275,
+      "station": "Aswan",
+      "period": "2010-11-13",
+      "Ridge": 4.73878,
+      "ExtraTrees": 4.83677,
+      "MLP": 4.76712
+    },
+    {
+      "actual": 4.59139,
+      "persistence": 4.78639,
+      "station": "Aswan",
+      "period": "2010-11-14",
+      "Ridge": 4.65592,
+      "ExtraTrees": 4.76992,
+      "MLP": 4.67331
+    },
+    {
+      "actual": 4.56278,
+      "persistence": 4.59139,
+      "station": "Aswan",
+      "period": "2010-11-15",
+      "Ridge": 4.5451,
+      "ExtraTrees": 4.64951,
+      "MLP": 4.5585
+    },
+    {
+      "actual": 4.43222,
+      "persistence": 4.56278,
+      "station": "Aswan",
+      "period": "2010-11-16",
+      "Ridge": 4.52158,
+      "ExtraTrees": 4.62158,
+      "MLP": 4.53184
+    },
+    {
+      "actual": 4.41222,
+      "persistence": 4.43222,
+      "station": "Aswan",
+      "period": "2010-11-17",
+      "Ridge": 4.44495,
+      "ExtraTrees": 4.57359,
+      "MLP": 4.45157
+    },
+    {
+      "actual": 4.62222,
+      "persistence": 4.41222,
+      "station": "Aswan",
+      "period": "2010-11-18",
+      "Ridge": 4.42642,
+      "ExtraTrees": 4.52883,
+      "MLP": 4.42996
+    },
+    {
+      "actual": 4.52417,
+      "persistence": 4.62222,
+      "station": "Aswan",
+      "period": "2010-11-19",
+      "Ridge": 4.52849,
+      "ExtraTrees": 4.61048,
+      "MLP": 4.53011
+    },
+    {
+      "actual": 4.54333,
+      "persistence": 4.52417,
+      "station": "Aswan",
+      "period": "2010-11-20",
+      "Ridge": 4.46961,
+      "ExtraTrees": 4.53687,
+      "MLP": 4.46778
+    },
+    {
+      "actual": 4.44833,
+      "persistence": 4.54333,
+      "station": "Aswan",
+      "period": "2010-11-21",
+      "Ridge": 4.47232,
+      "ExtraTrees": 4.54069,
+      "MLP": 4.46765
+    },
+    {
+      "actual": 4.66528,
+      "persistence": 4.44833,
+      "station": "Aswan",
+      "period": "2010-11-22",
+      "Ridge": 4.41554,
+      "ExtraTrees": 4.48425,
+      "MLP": 4.40747
+    },
+    {
+      "actual": 4.74333,
+      "persistence": 4.66528,
+      "station": "Aswan",
+      "period": "2010-11-23",
+      "Ridge": 4.52225,
+      "ExtraTrees": 4.47905,
+      "MLP": 4.51234
+    },
+    {
+      "actual": 4.47139,
+      "persistence": 4.74333,
+      "station": "Aswan",
+      "period": "2010-11-24",
+      "Ridge": 4.55654,
+      "ExtraTrees": 4.54438,
+      "MLP": 4.54412
+    },
+    {
+      "actual": 4.28694,
+      "persistence": 4.47139,
+      "station": "Aswan",
+      "period": "2010-11-25",
+      "Ridge": 4.40793,
+      "ExtraTrees": 4.39398,
+      "MLP": 4.3913
+    },
+    {
+      "actual": 4.28917,
+      "persistence": 4.28694,
+      "station": "Aswan",
+      "period": "2010-11-26",
+      "Ridge": 4.30538,
+      "ExtraTrees": 4.26482,
+      "MLP": 4.28497
+    },
+    {
+      "actual": 4.30361,
+      "persistence": 4.28917,
+      "station": "Aswan",
+      "period": "2010-11-27",
+      "Ridge": 4.30076,
+      "ExtraTrees": 4.25344,
+      "MLP": 4.27753
+    },
+    {
+      "actual": 4.14667,
+      "persistence": 4.30361,
+      "station": "Aswan",
+      "period": "2010-11-28",
+      "Ridge": 4.30281,
+      "ExtraTrees": 4.24719,
+      "MLP": 4.27683
+    },
+    {
+      "actual": 4.32917,
+      "persistence": 4.14667,
+      "station": "Aswan",
+      "period": "2010-11-29",
+      "Ridge": 4.21543,
+      "ExtraTrees": 4.20915,
+      "MLP": 4.18706
+    },
+    {
+      "actual": 4.56278,
+      "persistence": 4.5375,
+      "station": "Aswan",
+      "period": "2010-12-02",
+      "Ridge": 4.40581,
+      "ExtraTrees": 4.40043,
+      "MLP": 4.36994
+    },
+    {
+      "actual": 4.445,
+      "persistence": 4.56278,
+      "station": "Aswan",
+      "period": "2010-12-03",
+      "Ridge": 4.41486,
+      "ExtraTrees": 4.40775,
+      "MLP": 4.37641
+    },
+    {
+      "actual": 4.32639,
+      "persistence": 4.445,
+      "station": "Aswan",
+      "period": "2010-12-04",
+      "Ridge": 4.34933,
+      "ExtraTrees": 4.28458,
+      "MLP": 4.30762
+    },
+    {
+      "actual": 4.48167,
+      "persistence": 4.07778,
+      "station": "Aswan",
+      "period": "2010-12-07",
+      "Ridge": 4.14711,
+      "ExtraTrees": 4.13896,
+      "MLP": 4.09979
+    },
+    {
+      "actual": 4.46139,
+      "persistence": 4.48167,
+      "station": "Aswan",
+      "period": "2010-12-08",
+      "Ridge": 4.35566,
+      "ExtraTrees": 4.30286,
+      "MLP": 4.30367
+    },
+    {
+      "actual": 4.37278,
+      "persistence": 4.46139,
+      "station": "Aswan",
+      "period": "2010-12-09",
+      "Ridge": 4.34252,
+      "ExtraTrees": 4.23649,
+      "MLP": 4.2879
+    },
+    {
+      "actual": 4.26917,
+      "persistence": 4.37278,
+      "station": "Aswan",
+      "period": "2010-12-10",
+      "Ridge": 4.29391,
+      "ExtraTrees": 4.25584,
+      "MLP": 4.23633
+    },
+    {
+      "actual": 4.35806,
+      "persistence": 4.26917,
+      "station": "Aswan",
+      "period": "2010-12-11",
+      "Ridge": 4.23772,
+      "ExtraTrees": 4.2085,
+      "MLP": 4.17715
+    },
+    {
+      "actual": 4.25444,
+      "persistence": 4.35806,
+      "station": "Aswan",
+      "period": "2010-12-12",
+      "Ridge": 4.28255,
+      "ExtraTrees": 4.24665,
+      "MLP": 4.21997
+    },
+    {
+      "actual": 4.14833,
+      "persistence": 4.25444,
+      "station": "Aswan",
+      "period": "2010-12-13",
+      "Ridge": 4.22692,
+      "ExtraTrees": 4.23703,
+      "MLP": 4.16141
+    },
+    {
+      "actual": 4.17,
+      "persistence": 4.14833,
+      "station": "Aswan",
+      "period": "2010-12-14",
+      "Ridge": 4.17027,
+      "ExtraTrees": 4.10131,
+      "MLP": 4.10184
+    },
+    {
+      "actual": 4.49111,
+      "persistence": 4.17,
+      "station": "Aswan",
+      "period": "2010-12-15",
+      "Ridge": 4.18076,
+      "ExtraTrees": 4.10189,
+      "MLP": 4.11008
+    },
+    {
+      "actual": 4.26056,
+      "persistence": 4.49111,
+      "station": "Aswan",
+      "period": "2010-12-16",
+      "Ridge": 4.34822,
+      "ExtraTrees": 4.3341,
+      "MLP": 4.27682
+    },
+    {
+      "actual": 4.25472,
+      "persistence": 4.26056,
+      "station": "Aswan",
+      "period": "2010-12-17",
+      "Ridge": 4.22729,
+      "ExtraTrees": 4.24818,
+      "MLP": 4.15246
+    },
+    {
+      "actual": 4.20111,
+      "persistence": 4.25472,
+      "station": "Aswan",
+      "period": "2010-12-18",
+      "Ridge": 4.22423,
+      "ExtraTrees": 4.25622,
+      "MLP": 4.14713
+    },
+    {
+      "actual": 4.48694,
+      "persistence": 4.20111,
+      "station": "Aswan",
+      "period": "2010-12-19",
+      "Ridge": 4.19645,
+      "ExtraTrees": 4.17592,
+      "MLP": 4.11687
+    },
+    {
+      "actual": 4.45306,
+      "persistence": 4.48694,
+      "station": "Aswan",
+      "period": "2010-12-20",
+      "Ridge": 4.34658,
+      "ExtraTrees": 4.33094,
+      "MLP": 4.26624
+    },
+    {
+      "actual": 4.25778,
+      "persistence": 4.45306,
+      "station": "Aswan",
+      "period": "2010-12-21",
+      "Ridge": 4.32968,
+      "ExtraTrees": 4.29789,
+      "MLP": 4.24703
+    },
+    {
+      "actual": 4.39194,
+      "persistence": 4.32917,
+      "station": "Aswan",
+      "period": "2010-12-25",
+      "Ridge": 4.271,
+      "ExtraTrees": 4.22104,
+      "MLP": 4.18042
+    },
+    {
+      "actual": 4.42833,
+      "persistence": 4.39194,
+      "station": "Aswan",
+      "period": "2010-12-26",
+      "Ridge": 4.30608,
+      "ExtraTrees": 4.30579,
+      "MLP": 4.21354
+    },
+    {
+      "actual": 4.25444,
+      "persistence": 4.42833,
+      "station": "Aswan",
+      "period": "2010-12-27",
+      "Ridge": 4.32764,
+      "ExtraTrees": 4.35542,
+      "MLP": 4.23421
+    },
+    {
+      "actual": 4.0825,
+      "persistence": 4.25444,
+      "station": "Aswan",
+      "period": "2010-12-28",
+      "Ridge": 4.23944,
+      "ExtraTrees": 4.28159,
+      "MLP": 4.15297
+    },
+    {
+      "actual": 3.91222,
+      "persistence": 4.0825,
+      "station": "Aswan",
+      "period": "2010-12-29",
+      "Ridge": 4.15253,
+      "ExtraTrees": 4.08477,
+      "MLP": 4.0779
+    },
+    {
+      "actual": 3.92472,
+      "persistence": 3.91222,
+      "station": "Aswan",
+      "period": "2010-12-30",
+      "Ridge": 4.06677,
+      "ExtraTrees": 3.94533,
+      "MLP": 4.02364
+    },
+    {
+      "actual": 4.41389,
+      "persistence": 3.92472,
+      "station": "Aswan",
+      "period": "2010-12-31",
+      "Ridge": 4.07692,
+      "ExtraTrees": 3.95897,
+      "MLP": 4.03391
+    },
+    {
+      "actual": 3.83583,
+      "persistence": 3.90806,
+      "station": "Asyut",
+      "period": "2010-01-01",
+      "Ridge": 3.88616,
+      "ExtraTrees": 3.85485,
+      "MLP": 3.69461
+    },
+    {
+      "actual": 3.95,
+      "persistence": 3.83583,
+      "station": "Asyut",
+      "period": "2010-01-02",
+      "Ridge": 3.8526,
+      "ExtraTrees": 3.80143,
+      "MLP": 3.65191
+    },
+    {
+      "actual": 3.82556,
+      "persistence": 3.95,
+      "station": "Asyut",
+      "period": "2010-01-03",
+      "Ridge": 3.91684,
+      "ExtraTrees": 3.80235,
+      "MLP": 3.721
+    },
+    {
+      "actual": 3.98083,
+      "persistence": 3.82556,
+      "station": "Asyut",
+      "period": "2010-01-04",
+      "Ridge": 3.85649,
+      "ExtraTrees": 3.72661,
+      "MLP": 3.64755
+    },
+    {
+      "actual": 3.66611,
+      "persistence": 3.98083,
+      "station": "Asyut",
+      "period": "2010-01-05",
+      "Ridge": 3.94278,
+      "ExtraTrees": 3.77457,
+      "MLP": 3.74173
+    },
+    {
+      "actual": 3.66361,
+      "persistence": 3.66611,
+      "station": "Asyut",
+      "period": "2010-01-06",
+      "Ridge": 3.7834,
+      "ExtraTrees": 3.58014,
+      "MLP": 3.55946
+    },
+    {
+      "actual": 3.74222,
+      "persistence": 3.66361,
+      "station": "Asyut",
+      "period": "2010-01-07",
+      "Ridge": 3.78766,
+      "ExtraTrees": 3.64682,
+      "MLP": 3.56184
+    },
+    {
+      "actual": 3.78861,
+      "persistence": 3.74222,
+      "station": "Asyut",
+      "period": "2010-01-08",
+      "Ridge": 3.83463,
+      "ExtraTrees": 3.75703,
+      "MLP": 3.61043
+    },
+    {
+      "actual": 3.99861,
+      "persistence": 3.78861,
+      "station": "Asyut",
+      "period": "2010-01-09",
+      "Ridge": 3.865,
+      "ExtraTrees": 3.70392,
+      "MLP": 3.64105
+    },
+    {
+      "actual": 4.24083,
+      "persistence": 3.99861,
+      "station": "Asyut",
+      "period": "2010-01-10",
+      "Ridge": 3.98124,
+      "ExtraTrees": 3.71508,
+      "MLP": 3.77024
+    },
+    {
+      "actual": 4.08528,
+      "persistence": 4.24083,
+      "station": "Asyut",
+      "period": "2010-01-11",
+      "Ridge": 4.1146,
+      "ExtraTrees": 3.75617,
+      "MLP": 3.93902
+    },
+    {
+      "actual": 3.54694,
+      "persistence": 4.08528,
+      "station": "Asyut",
+      "period": "2010-01-12",
+      "Ridge": 4.04007,
+      "ExtraTrees": 3.51653,
+      "MLP": 3.84172
+    },
+    {
+      "actual": 4.20389,
+      "persistence": 4.19306,
+      "station": "Asyut",
+      "period": "2010-01-15",
+      "Ridge": 4.11858,
+      "ExtraTrees": 3.87823,
+      "MLP": 3.94097
+    },
+    {
+      "actual": 3.89806,
+      "persistence": 4.20389,
+      "station": "Asyut",
+      "period": "2010-01-16",
+      "Ridge": 4.13212,
+      "ExtraTrees": 3.74766,
+      "MLP": 3.95799
+    },
+    {
+      "actual": 4.08389,
+      "persistence": 3.89806,
+      "station": "Asyut",
+      "period": "2010-01-17",
+      "Ridge": 3.9802,
+      "ExtraTrees": 3.74465,
+      "MLP": 3.78153
+    },
+    {
+      "actual": 3.96806,
+      "persistence": 4.08389,
+      "station": "Asyut",
+      "period": "2010-01-18",
+      "Ridge": 4.0858,
+      "ExtraTrees": 3.92136,
+      "MLP": 3.90628
+    },
+    {
+      "actual": 3.63806,
+      "persistence": 3.96806,
+      "station": "Asyut",
+      "period": "2010-01-19",
+      "Ridge": 4.03379,
+      "ExtraTrees": 3.93916,
+      "MLP": 3.84758
+    },
+    {
+      "actual": 3.49111,
+      "persistence": 3.63806,
+      "station": "Asyut",
+      "period": "2010-01-20",
+      "Ridge": 3.86994,
+      "ExtraTrees": 3.70458,
+      "MLP": 3.69898
+    },
+    {
+      "actual": 4.19833,
+      "persistence": 3.49111,
+      "station": "Asyut",
+      "period": "2010-01-21",
+      "Ridge": 3.80212,
+      "ExtraTrees": 3.36093,
+      "MLP": 3.65589
+    },
+    {
+      "actual": 4.44944,
+      "persistence": 4.19833,
+      "station": "Asyut",
+      "period": "2010-01-22",
+      "Ridge": 4.18149,
+      "ExtraTrees": 3.96336,
+      "MLP": 4.02272
+    },
+    {
+      "actual": 4.44222,
+      "persistence": 4.44944,
+      "station": "Asyut",
+      "period": "2010-01-23",
+      "Ridge": 4.32243,
+      "ExtraTrees": 4.27501,
+      "MLP": 4.18017
+    },
+    {
+      "actual": 4.29306,
+      "persistence": 4.44222,
+      "station": "Asyut",
+      "period": "2010-01-24",
+      "Ridge": 4.32841,
+      "ExtraTrees": 4.29242,
+      "MLP": 4.18549
+    },
+    {
+      "actual": 4.35389,
+      "persistence": 4.29306,
+      "station": "Asyut",
+      "period": "2010-01-25",
+      "Ridge": 4.26033,
+      "ExtraTrees": 4.0699,
+      "MLP": 4.11992
+    },
+    {
+      "actual": 4.62444,
+      "persistence": 4.35389,
+      "station": "Asyut",
+      "period": "2010-01-26",
+      "Ridge": 4.30237,
+      "ExtraTrees": 4.28221,
+      "MLP": 4.15978
+    },
+    {
+      "actual": 3.70611,
+      "persistence": 4.62444,
+      "station": "Asyut",
+      "period": "2010-01-27",
+      "Ridge": 4.45437,
+      "ExtraTrees": 4.33978,
+      "MLP": 4.32425
+    },
+    {
+      "actual": 4.54083,
+      "persistence": 3.70611,
+      "station": "Asyut",
+      "period": "2010-01-28",
+      "Ridge": 3.98446,
+      "ExtraTrees": 3.9244,
+      "MLP": 3.86283
+    },
+    {
+      "actual": 4.53056,
+      "persistence": 4.54083,
+      "station": "Asyut",
+      "period": "2010-01-29",
+      "Ridge": 4.4321,
+      "ExtraTrees": 4.31711,
+      "MLP": 4.29081
+    },
+    {
+      "actual": 1.49417,
+      "persistence": 4.53056,
+      "station": "Asyut",
+      "period": "2010-01-30",
+      "Ridge": 4.43778,
+      "ExtraTrees": 4.25796,
+      "MLP": 4.29666
+    },
+    {
+      "actual": 3.55528,
+      "persistence": 1.49417,
+      "station": "Asyut",
+      "period": "2010-01-31",
+      "Ridge": 2.86016,
+      "ExtraTrees": 3.60121,
+      "MLP": 3.3242
+    },
+    {
+      "actual": 4.83167,
+      "persistence": 3.55528,
+      "station": "Asyut",
+      "period": "2010-02-01",
+      "Ridge": 3.95016,
+      "ExtraTrees": 3.88845,
+      "MLP": 3.89111
+    },
+    {
+      "actual": 4.62222,
+      "persistence": 4.83167,
+      "station": "Asyut",
+      "period": "2010-02-02",
+      "Ridge": 4.62973,
+      "ExtraTrees": 4.45096,
+      "MLP": 4.50379
+    },
+    {
+      "actual": 4.67972,
+      "persistence": 4.62222,
+      "station": "Asyut",
+      "period": "2010-02-03",
+      "Ridge": 4.53198,
+      "ExtraTrees": 4.34002,
+      "MLP": 4.39819
+    },
+    {
+      "actual": 4.72611,
+      "persistence": 4.67972,
+      "station": "Asyut",
+      "period": "2010-02-04",
+      "Ridge": 4.57412,
+      "ExtraTrees": 4.53049,
+      "MLP": 4.44147
+    },
+    {
+      "actual": 4.95861,
+      "persistence": 4.72611,
+      "station": "Asyut",
+      "period": "2010-02-05",
+      "Ridge": 4.61063,
+      "ExtraTrees": 4.45927,
+      "MLP": 4.47871
+    },
+    {
+      "actual": 4.54472,
+      "persistence": 4.95861,
+      "station": "Asyut",
+      "period": "2010-02-06",
+      "Ridge": 4.74471,
+      "ExtraTrees": 4.67928,
+      "MLP": 4.61979
+    },
+    {
+      "actual": 4.88083,
+      "persistence": 4.54472,
+      "station": "Asyut",
+      "period": "2010-02-07",
+      "Ridge": 4.54073,
+      "ExtraTrees": 4.56572,
+      "MLP": 4.41033
+    },
+    {
+      "actual": 5.06722,
+      "persistence": 4.88083,
+      "station": "Asyut",
+      "period": "2010-02-08",
+      "Ridge": 4.72939,
+      "ExtraTrees": 4.60278,
+      "MLP": 4.60003
+    },
+    {
+      "actual": 5.035,
+      "persistence": 5.06722,
+      "station": "Asyut",
+      "period": "2010-02-09",
+      "Ridge": 4.83987,
+      "ExtraTrees": 4.89273,
+      "MLP": 4.71162
+    },
+    {
+      "actual": 4.60611,
+      "persistence": 4.48,
+      "station": "Asyut",
+      "period": "2010-02-26",
+      "Ridge": 4.77533,
+      "ExtraTrees": 5.33337,
+      "MLP": 4.88411
+    },
+    {
+      "actual": 5.56028,
+      "persistence": 4.60611,
+      "station": "Asyut",
+      "period": "2010-02-27",
+      "Ridge": 4.85669,
+      "ExtraTrees": 5.24994,
+      "MLP": 4.96133
+    },
+    {
+      "actual": 5.52083,
+      "persistence": 5.56028,
+      "station": "Asyut",
+      "period": "2010-02-28",
+      "Ridge": 5.37144,
+      "ExtraTrees": 5.48421,
+      "MLP": 5.3548
+    },
+    {
+      "actual": 5.90306,
+      "persistence": 5.52083,
+      "station": "Asyut",
+      "period": "2010-03-01",
+      "Ridge": 5.36635,
+      "ExtraTrees": 5.5275,
+      "MLP": 5.3591
+    },
+    {
+      "actual": 5.66583,
+      "persistence": 5.90306,
+      "station": "Asyut",
+      "period": "2010-03-02",
+      "Ridge": 5.58199,
+      "ExtraTrees": 5.41796,
+      "MLP": 5.62747
+    },
+    {
+      "actual": 5.98472,
+      "persistence": 5.66583,
+      "station": "Asyut",
+      "period": "2010-03-03",
+      "Ridge": 5.47357,
+      "ExtraTrees": 5.28188,
+      "MLP": 5.4865
+    },
+    {
+      "actual": 5.72778,
+      "persistence": 5.98472,
+      "station": "Asyut",
+      "period": "2010-03-04",
+      "Ridge": 5.65622,
+      "ExtraTrees": 5.9343,
+      "MLP": 5.75189
+    },
+    {
+      "actual": 5.635,
+      "persistence": 5.72778,
+      "station": "Asyut",
+      "period": "2010-03-05",
+      "Ridge": 5.53762,
+      "ExtraTrees": 5.50989,
+      "MLP": 5.5776
+    },
+    {
+      "actual": 5.59444,
+      "persistence": 5.635,
+      "station": "Asyut",
+      "period": "2010-03-06",
+      "Ridge": 5.50499,
+      "ExtraTrees": 5.09371,
+      "MLP": 5.53234
+    },
+    {
+      "actual": 5.95972,
+      "persistence": 5.59444,
+      "station": "Asyut",
+      "period": "2010-03-07",
+      "Ridge": 5.49975,
+      "ExtraTrees": 5.15646,
+      "MLP": 5.54196
+    },
+    {
+      "actual": 5.93139,
+      "persistence": 5.95972,
+      "station": "Asyut",
+      "period": "2010-03-08",
+      "Ridge": 5.70693,
+      "ExtraTrees": 5.78338,
+      "MLP": 5.84111
+    },
+    {
+      "actual": 5.4525,
+      "persistence": 5.93139,
+      "station": "Asyut",
+      "period": "2010-03-09",
+      "Ridge": 5.70819,
+      "ExtraTrees": 5.85747,
+      "MLP": 5.84101
+    },
+    {
+      "actual": 5.71194,
+      "persistence": 5.4525,
+      "station": "Asyut",
+      "period": "2010-03-10",
+      "Ridge": 5.47373,
+      "ExtraTrees": 5.75524,
+      "MLP": 5.5878
+    },
+    {
+      "actual": 6.185,
+      "persistence": 5.71194,
+      "station": "Asyut",
+      "period": "2010-03-11",
+      "Ridge": 5.62566,
+      "ExtraTrees": 5.73596,
+      "MLP": 5.70467
+    },
+    {
+      "actual": 6.24278,
+      "persistence": 6.185,
+      "station": "Asyut",
+      "period": "2010-03-12",
+      "Ridge": 5.88941,
+      "ExtraTrees": 6.13576,
+      "MLP": 6.05828
+    },
+    {
+      "actual": 6.095,
+      "persistence": 6.24278,
+      "station": "Asyut",
+      "period": "2010-03-13",
+      "Ridge": 5.93589,
+      "ExtraTrees": 6.22545,
+      "MLP": 6.10755
+    },
+    {
+      "actual": 6.35833,
+      "persistence": 5.10861,
+      "station": "Asyut",
+      "period": "2010-03-16",
+      "Ridge": 5.39127,
+      "ExtraTrees": 5.65785,
+      "MLP": 5.66984
+    },
+    {
+      "actual": 6.19139,
+      "persistence": 6.35833,
+      "station": "Asyut",
+      "period": "2010-03-17",
+      "Ridge": 6.06155,
+      "ExtraTrees": 6.27023,
+      "MLP": 6.18714
+    },
+    {
+      "actual": 6.6325,
+      "persistence": 6.19139,
+      "station": "Asyut",
+      "period": "2010-03-18",
+      "Ridge": 5.99052,
+      "ExtraTrees": 6.08798,
+      "MLP": 6.11418
+    },
+    {
+      "actual": 6.71389,
+      "persistence": 6.6325,
+      "station": "Asyut",
+      "period": "2010-03-19",
+      "Ridge": 6.23767,
+      "ExtraTrees": 6.53303,
+      "MLP": 6.34944
+    },
+    {
+      "actual": 6.8,
+      "persistence": 6.71389,
+      "station": "Asyut",
+      "period": "2010-03-20",
+      "Ridge": 6.29659,
+      "ExtraTrees": 6.45559,
+      "MLP": 6.40292
+    },
+    {
+      "actual": 6.69306,
+      "persistence": 6.8,
+      "station": "Asyut",
+      "period": "2010-03-21",
+      "Ridge": 6.35797,
+      "ExtraTrees": 6.55161,
+      "MLP": 6.46989
+    },
+    {
+      "actual": 6.31861,
+      "persistence": 6.69306,
+      "station": "Asyut",
+      "period": "2010-03-22",
+      "Ridge": 6.31832,
+      "ExtraTrees": 6.5824,
+      "MLP": 6.40383
+    },
+    {
+      "actual": 6.14167,
+      "persistence": 6.31861,
+      "station": "Asyut",
+      "period": "2010-03-23",
+      "Ridge": 6.13868,
+      "ExtraTrees": 5.77972,
+      "MLP": 6.20693
+    },
+    {
+      "actual": 6.64917,
+      "persistence": 6.14167,
+      "station": "Asyut",
+      "period": "2010-03-24",
+      "Ridge": 6.06236,
+      "ExtraTrees": 6.12025,
+      "MLP": 6.12685
+    },
+    {
+      "actual": 6.61056,
+      "persistence": 6.64917,
+      "station": "Asyut",
+      "period": "2010-03-25",
+      "Ridge": 6.34417,
+      "ExtraTrees": 6.6478,
+      "MLP": 6.3978
+    },
+    {
+      "actual": 6.0275,
+      "persistence": 6.61056,
+      "station": "Asyut",
+      "period": "2010-03-26",
+      "Ridge": 6.34018,
+      "ExtraTrees": 6.56773,
+      "MLP": 6.38191
+    },
+    {
+      "actual": 6.71528,
+      "persistence": 6.0275,
+      "station": "Asyut",
+      "period": "2010-03-27",
+      "Ridge": 6.05126,
+      "ExtraTrees": 6.30957,
+      "MLP": 6.08967
+    },
+    {
+      "actual": 6.58917,
+      "persistence": 6.71528,
+      "station": "Asyut",
+      "period": "2010-03-28",
+      "Ridge": 6.4273,
+      "ExtraTrees": 6.51508,
+      "MLP": 6.46561
+    },
+    {
+      "actual": 6.02972,
+      "persistence": 6.58917,
+      "station": "Asyut",
+      "period": "2010-03-29",
+      "Ridge": 6.3774,
+      "ExtraTrees": 6.48379,
+      "MLP": 6.38866
+    },
+    {
+      "actual": 6.92111,
+      "persistence": 6.02972,
+      "station": "Asyut",
+      "period": "2010-03-30",
+      "Ridge": 6.1007,
+      "ExtraTrees": 6.15331,
+      "MLP": 6.10956
+    },
+    {
+      "actual": 7.18306,
+      "persistence": 6.92111,
+      "station": "Asyut",
+      "period": "2010-03-31",
+      "Ridge": 6.58313,
+      "ExtraTrees": 6.7504,
+      "MLP": 6.65714
+    },
+    {
+      "actual": 6.98056,
+      "persistence": 7.18306,
+      "station": "Asyut",
+      "period": "2010-04-01",
+      "Ridge": 6.73613,
+      "ExtraTrees": 6.88733,
+      "MLP": 6.86677
+    },
+    {
+      "actual": 6.54306,
+      "persistence": 6.98056,
+      "station": "Asyut",
+      "period": "2010-04-02",
+      "Ridge": 6.64604,
+      "ExtraTrees": 6.84525,
+      "MLP": 6.72065
+    },
+    {
+      "actual": 6.62278,
+      "persistence": 6.54306,
+      "station": "Asyut",
+      "period": "2010-04-03",
+      "Ridge": 6.4329,
+      "ExtraTrees": 6.56109,
+      "MLP": 6.39068
+    },
+    {
+      "actual": 6.54889,
+      "persistence": 6.62278,
+      "station": "Asyut",
+      "period": "2010-04-04",
+      "Ridge": 6.49034,
+      "ExtraTrees": 6.68678,
+      "MLP": 6.44939
+    },
+    {
+      "actual": 7.06528,
+      "persistence": 6.54889,
+      "station": "Asyut",
+      "period": "2010-04-05",
+      "Ridge": 6.46732,
+      "ExtraTrees": 6.58263,
+      "MLP": 6.40658
+    },
+    {
+      "actual": 6.98639,
+      "persistence": 7.06528,
+      "station": "Asyut",
+      "period": "2010-04-06",
+      "Ridge": 6.75309,
+      "ExtraTrees": 7.00948,
+      "MLP": 6.82188
+    },
+    {
+      "actual": 7.02889,
+      "persistence": 6.98639,
+      "station": "Asyut",
+      "period": "2010-04-07",
+      "Ridge": 6.72729,
+      "ExtraTrees": 6.72634,
+      "MLP": 6.77059
+    },
+    {
+      "actual": 7.15194,
+      "persistence": 7.02889,
+      "station": "Asyut",
+      "period": "2010-04-08",
+      "Ridge": 6.76491,
+      "ExtraTrees": 7.01333,
+      "MLP": 6.81231
+    },
+    {
+      "actual": 6.54972,
+      "persistence": 7.15194,
+      "station": "Asyut",
+      "period": "2010-04-09",
+      "Ridge": 6.84459,
+      "ExtraTrees": 6.94674,
+      "MLP": 6.91576
+    },
+    {
+      "actual": 6.58139,
+      "persistence": 6.54972,
+      "station": "Asyut",
+      "period": "2010-04-10",
+      "Ridge": 6.54464,
+      "ExtraTrees": 6.60505,
+      "MLP": 6.44749
+    },
+    {
+      "actual": 5.78444,
+      "persistence": 6.58139,
+      "station": "Asyut",
+      "period": "2010-04-11",
+      "Ridge": 6.57629,
+      "ExtraTrees": 6.52162,
+      "MLP": 6.47474
+    },
+    {
+      "actual": 7.17722,
+      "persistence": 5.78444,
+      "station": "Asyut",
+      "period": "2010-04-12",
+      "Ridge": 6.17423,
+      "ExtraTrees": 6.41028,
+      "MLP": 6.22607
+    },
+    {
+      "actual": 7.00306,
+      "persistence": 7.17722,
+      "station": "Asyut",
+      "period": "2010-04-13",
+      "Ridge": 6.9179,
+      "ExtraTrees": 6.97708,
+      "MLP": 6.97198
+    },
+    {
+      "actual": 6.56306,
+      "persistence": 7.00306,
+      "station": "Asyut",
+      "period": "2010-04-14",
+      "Ridge": 6.8415,
+      "ExtraTrees": 6.76824,
+      "MLP": 6.83436
+    },
+    {
+      "actual": 6.6875,
+      "persistence": 6.56306,
+      "station": "Asyut",
+      "period": "2010-04-15",
+      "Ridge": 6.62587,
+      "ExtraTrees": 6.72224,
+      "MLP": 6.49631
+    },
+    {
+      "actual": 7.12889,
+      "persistence": 6.6875,
+      "station": "Asyut",
+      "period": "2010-04-16",
+      "Ridge": 6.70547,
+      "ExtraTrees": 6.65979,
+      "MLP": 6.57945
+    },
+    {
+      "actual": 6.69944,
+      "persistence": 7.12889,
+      "station": "Asyut",
+      "period": "2010-04-17",
+      "Ridge": 6.95079,
+      "ExtraTrees": 6.91743,
+      "MLP": 6.9603
+    },
+    {
+      "actual": 6.69639,
+      "persistence": 6.69944,
+      "station": "Asyut",
+      "period": "2010-04-18",
+      "Ridge": 6.74029,
+      "ExtraTrees": 6.63674,
+      "MLP": 6.60248
+    },
+    {
+      "actual": 6.91111,
+      "persistence": 6.69639,
+      "station": "Asyut",
+      "period": "2010-04-19",
+      "Ridge": 6.75276,
+      "ExtraTrees": 6.57017,
+      "MLP": 6.60638
+    },
+    {
+      "actual": 6.21639,
+      "persistence": 6.91111,
+      "station": "Asyut",
+      "period": "2010-04-20",
+      "Ridge": 6.87905,
+      "ExtraTrees": 6.9271,
+      "MLP": 6.79504
+    },
+    {
+      "actual": 6.33278,
+      "persistence": 6.21639,
+      "station": "Asyut",
+      "period": "2010-04-21",
+      "Ridge": 6.5293,
+      "ExtraTrees": 5.81915,
+      "MLP": 6.37419
+    },
+    {
+      "actual": 7.57833,
+      "persistence": 6.33278,
+      "station": "Asyut",
+      "period": "2010-04-22",
+      "Ridge": 6.60384,
+      "ExtraTrees": 5.95011,
+      "MLP": 6.43134
+    },
+    {
+      "actual": 7.56667,
+      "persistence": 7.57833,
+      "station": "Asyut",
+      "period": "2010-04-23",
+      "Ridge": 7.26908,
+      "ExtraTrees": 7.25376,
+      "MLP": 7.34729
+    },
+    {
+      "actual": 7.72417,
+      "persistence": 7.56667,
+      "station": "Asyut",
+      "period": "2010-04-24",
+      "Ridge": 7.27629,
+      "ExtraTrees": 7.218,
+      "MLP": 7.3455
+    },
+    {
+      "actual": 6.82611,
+      "persistence": 7.72417,
+      "station": "Asyut",
+      "period": "2010-04-25",
+      "Ridge": 7.37185,
+      "ExtraTrees": 7.30819,
+      "MLP": 7.4497
+    },
+    {
+      "actual": 7.48167,
+      "persistence": 6.82611,
+      "station": "Asyut",
+      "period": "2010-04-26",
+      "Ridge": 6.9149,
+      "ExtraTrees": 6.84008,
+      "MLP": 6.76251
+    },
+    {
+      "actual": 7.30611,
+      "persistence": 7.48167,
+      "station": "Asyut",
+      "period": "2010-04-27",
+      "Ridge": 7.27074,
+      "ExtraTrees": 7.04858,
+      "MLP": 7.29997
+    },
+    {
+      "actual": 6.27194,
+      "persistence": 7.30611,
+      "station": "Asyut",
+      "period": "2010-04-28",
+      "Ridge": 7.19151,
+      "ExtraTrees": 7.0859,
+      "MLP": 7.17828
+    },
+    {
+      "actual": 6.5025,
+      "persistence": 6.27194,
+      "station": "Asyut",
+      "period": "2010-04-29",
+      "Ridge": 6.6628,
+      "ExtraTrees": 6.47046,
+      "MLP": 6.48071
+    },
+    {
+      "actual": 3.56917,
+      "persistence": 6.5025,
+      "station": "Asyut",
+      "period": "2010-04-30",
+      "Ridge": 6.79571,
+      "ExtraTrees": 6.69555,
+      "MLP": 6.60677
+    },
+    {
+      "actual": 7.37583,
+      "persistence": 3.56917,
+      "station": "Asyut",
+      "period": "2010-05-01",
+      "Ridge": 5.27284,
+      "ExtraTrees": 7.00477,
+      "MLP": 6.6676
+    },
+    {
+      "actual": 7.51778,
+      "persistence": 7.37583,
+      "station": "Asyut",
+      "period": "2010-05-02",
+      "Ridge": 7.27668,
+      "ExtraTrees": 6.90858,
+      "MLP": 7.23852
+    },
+    {
+      "actual": 7.70861,
+      "persistence": 7.51778,
+      "station": "Asyut",
+      "period": "2010-05-03",
+      "Ridge": 7.36265,
+      "ExtraTrees": 6.79395,
+      "MLP": 7.34177
+    },
+    {
+      "actual": 7.62806,
+      "persistence": 7.70861,
+      "station": "Asyut",
+      "period": "2010-05-04",
+      "Ridge": 7.474,
+      "ExtraTrees": 7.20568,
+      "MLP": 7.47964
+    },
+    {
+      "actual": 7.81944,
+      "persistence": 7.62806,
+      "station": "Asyut",
+      "period": "2010-05-05",
+      "Ridge": 7.44314,
+      "ExtraTrees": 7.18861,
+      "MLP": 7.42496
+    },
+    {
+      "actual": 7.65194,
+      "persistence": 7.81944,
+      "station": "Asyut",
+      "period": "2010-05-06",
+      "Ridge": 7.55438,
+      "ExtraTrees": 7.47177,
+      "MLP": 7.56288
+    },
+    {
+      "actual": 7.23139,
+      "persistence": 7.65194,
+      "station": "Asyut",
+      "period": "2010-05-07",
+      "Ridge": 7.47762,
+      "ExtraTrees": 7.19119,
+      "MLP": 7.44665
+    },
+    {
+      "actual": 7.25528,
+      "persistence": 7.23139,
+      "station": "Asyut",
+      "period": "2010-05-08",
+      "Ridge": 7.26822,
+      "ExtraTrees": 7.07006,
+      "MLP": 7.15065
+    },
+    {
+      "actual": 7.71833,
+      "persistence": 7.04639,
+      "station": "Asyut",
+      "period": "2010-05-19",
+      "Ridge": 7.27401,
+      "ExtraTrees": 6.93576,
+      "MLP": 7.10516
+    },
+    {
+      "actual": 7.99528,
+      "persistence": 7.71833,
+      "station": "Asyut",
+      "period": "2010-05-20",
+      "Ridge": 7.63354,
+      "ExtraTrees": 7.40055,
+      "MLP": 7.51888
+    },
+    {
+      "actual": 7.82944,
+      "persistence": 7.9025,
+      "station": "Asyut",
+      "period": "2010-05-24",
+      "Ridge": 7.75906,
+      "ExtraTrees": 7.8838,
+      "MLP": 7.65511
+    },
+    {
+      "actual": 7.91222,
+      "persistence": 8.06,
+      "station": "Asyut",
+      "period": "2010-05-29",
+      "Ridge": 7.87215,
+      "ExtraTrees": 7.87483,
+      "MLP": 7.77546
+    },
+    {
+      "actual": 7.56278,
+      "persistence": 6.71917,
+      "station": "Asyut",
+      "period": "2010-06-02",
+      "Ridge": 7.19031,
+      "ExtraTrees": 7.21625,
+      "MLP": 7.02497
+    },
+    {
+      "actual": 7.37833,
+      "persistence": 7.56278,
+      "station": "Asyut",
+      "period": "2010-06-03",
+      "Ridge": 7.63603,
+      "ExtraTrees": 7.53735,
+      "MLP": 7.48549
+    },
+    {
+      "actual": 7.73972,
+      "persistence": 7.37833,
+      "station": "Asyut",
+      "period": "2010-06-04",
+      "Ridge": 7.54352,
+      "ExtraTrees": 7.28353,
+      "MLP": 7.3925
+    },
+    {
+      "actual": 7.85639,
+      "persistence": 7.73972,
+      "station": "Asyut",
+      "period": "2010-06-05",
+      "Ridge": 7.73636,
+      "ExtraTrees": 7.67513,
+      "MLP": 7.59327
+    },
+    {
+      "actual": 7.26361,
+      "persistence": 7.85639,
+      "station": "Asyut",
+      "period": "2010-06-06",
+      "Ridge": 7.80086,
+      "ExtraTrees": 7.79586,
+      "MLP": 7.66611
+    },
+    {
+      "actual": 7.01,
+      "persistence": 7.26361,
+      "station": "Asyut",
+      "period": "2010-06-07",
+      "Ridge": 7.49386,
+      "ExtraTrees": 7.40629,
+      "MLP": 7.34919
+    },
+    {
+      "actual": 7.88028,
+      "persistence": 7.01,
+      "station": "Asyut",
+      "period": "2010-06-08",
+      "Ridge": 7.36405,
+      "ExtraTrees": 7.35548,
+      "MLP": 7.21865
+    },
+    {
+      "actual": 8.04611,
+      "persistence": 7.88028,
+      "station": "Asyut",
+      "period": "2010-06-09",
+      "Ridge": 7.82208,
+      "ExtraTrees": 7.90858,
+      "MLP": 7.69305
+    },
+    {
+      "actual": 7.65639,
+      "persistence": 8.04611,
+      "station": "Asyut",
+      "period": "2010-06-10",
+      "Ridge": 7.91121,
+      "ExtraTrees": 7.96684,
+      "MLP": 7.79991
+    },
+    {
+      "actual": 7.62333,
+      "persistence": 7.665,
+      "station": "Asyut",
+      "period": "2010-06-13",
+      "Ridge": 7.71716,
+      "ExtraTrees": 7.72707,
+      "MLP": 7.59991
+    },
+    {
+      "actual": 7.7575,
+      "persistence": 7.62333,
+      "station": "Asyut",
+      "period": "2010-06-14",
+      "Ridge": 7.69659,
+      "ExtraTrees": 7.67097,
+      "MLP": 7.58295
+    },
+    {
+      "actual": 7.70556,
+      "persistence": 7.7575,
+      "station": "Asyut",
+      "period": "2010-06-15",
+      "Ridge": 7.76775,
+      "ExtraTrees": 7.69977,
+      "MLP": 7.66054
+    },
+    {
+      "actual": 7.68889,
+      "persistence": 7.70556,
+      "station": "Asyut",
+      "period": "2010-06-16",
+      "Ridge": 7.74124,
+      "ExtraTrees": 7.64081,
+      "MLP": 7.63785
+    },
+    {
+      "actual": 7.72639,
+      "persistence": 7.68889,
+      "station": "Asyut",
+      "period": "2010-06-17",
+      "Ridge": 7.73291,
+      "ExtraTrees": 7.66787,
+      "MLP": 7.63406
+    },
+    {
+      "actual": 7.74361,
+      "persistence": 7.72639,
+      "station": "Asyut",
+      "period": "2010-06-18",
+      "Ridge": 7.75264,
+      "ExtraTrees": 7.65951,
+      "MLP": 7.65933
+    },
+    {
+      "actual": 7.28806,
+      "persistence": 7.74361,
+      "station": "Asyut",
+      "period": "2010-06-19",
+      "Ridge": 7.76149,
+      "ExtraTrees": 7.71286,
+      "MLP": 7.67358
+    },
+    {
+      "actual": 6.93389,
+      "persistence": 7.28806,
+      "station": "Asyut",
+      "period": "2010-06-20",
+      "Ridge": 7.52265,
+      "ExtraTrees": 7.41731,
+      "MLP": 7.43322
+    },
+    {
+      "actual": 7.05,
+      "persistence": 6.93389,
+      "station": "Asyut",
+      "period": "2010-06-21",
+      "Ridge": 7.33659,
+      "ExtraTrees": 7.27991,
+      "MLP": 7.24734
+    },
+    {
+      "actual": 7.30694,
+      "persistence": 7.05,
+      "station": "Asyut",
+      "period": "2010-06-22",
+      "Ridge": 7.39634,
+      "ExtraTrees": 7.47447,
+      "MLP": 7.31452
+    },
+    {
+      "actual": 7.62556,
+      "persistence": 7.30694,
+      "station": "Asyut",
+      "period": "2010-06-23",
+      "Ridge": 7.5295,
+      "ExtraTrees": 7.44633,
+      "MLP": 7.45741
+    },
+    {
+      "actual": 7.34944,
+      "persistence": 7.62556,
+      "station": "Asyut",
+      "period": "2010-06-24",
+      "Ridge": 7.69465,
+      "ExtraTrees": 7.60971,
+      "MLP": 7.63339
+    },
+    {
+      "actual": 7.97778,
+      "persistence": 7.34944,
+      "station": "Asyut",
+      "period": "2010-06-25",
+      "Ridge": 7.54832,
+      "ExtraTrees": 7.42007,
+      "MLP": 7.48911
+    },
+    {
+      "actual": 7.98083,
+      "persistence": 7.97778,
+      "station": "Asyut",
+      "period": "2010-06-26",
+      "Ridge": 7.87498,
+      "ExtraTrees": 7.87473,
+      "MLP": 7.8316
+    },
+    {
+      "actual": 8.03,
+      "persistence": 7.98083,
+      "station": "Asyut",
+      "period": "2010-06-27",
+      "Ridge": 7.87417,
+      "ExtraTrees": 7.90008,
+      "MLP": 7.83738
+    },
+    {
+      "actual": 7.72333,
+      "persistence": 8.03,
+      "station": "Asyut",
+      "period": "2010-06-28",
+      "Ridge": 7.89721,
+      "ExtraTrees": 7.91355,
+      "MLP": 7.86787
+    },
+    {
+      "actual": 7.54917,
+      "persistence": 7.72333,
+      "station": "Asyut",
+      "period": "2010-06-29",
+      "Ridge": 7.73378,
+      "ExtraTrees": 7.77857,
+      "MLP": 7.7067
+    },
+    {
+      "actual": 7.93194,
+      "persistence": 7.54917,
+      "station": "Asyut",
+      "period": "2010-06-30",
+      "Ridge": 7.6394,
+      "ExtraTrees": 7.67771,
+      "MLP": 7.61675
+    },
+    {
+      "actual": 8.00083,
+      "persistence": 7.93194,
+      "station": "Asyut",
+      "period": "2010-07-01",
+      "Ridge": 7.83619,
+      "ExtraTrees": 7.83975,
+      "MLP": 7.82648
+    },
+    {
+      "actual": 7.9375,
+      "persistence": 8.00083,
+      "station": "Asyut",
+      "period": "2010-07-02",
+      "Ridge": 7.86845,
+      "ExtraTrees": 7.88178,
+      "MLP": 7.86713
+    },
+    {
+      "actual": 7.93778,
+      "persistence": 7.9375,
+      "station": "Asyut",
+      "period": "2010-07-03",
+      "Ridge": 7.83125,
+      "ExtraTrees": 7.77357,
+      "MLP": 7.83648
+    },
+    {
+      "actual": 7.66139,
+      "persistence": 7.93778,
+      "station": "Asyut",
+      "period": "2010-07-04",
+      "Ridge": 7.82706,
+      "ExtraTrees": 7.76633,
+      "MLP": 7.83658
+    },
+    {
+      "actual": 7.5325,
+      "persistence": 7.66139,
+      "station": "Asyut",
+      "period": "2010-07-05",
+      "Ridge": 7.67783,
+      "ExtraTrees": 7.79231,
+      "MLP": 7.69331
+    },
+    {
+      "actual": 7.78333,
+      "persistence": 7.5325,
+      "station": "Asyut",
+      "period": "2010-07-06",
+      "Ridge": 7.60552,
+      "ExtraTrees": 7.65528,
+      "MLP": 7.62522
+    },
+    {
+      "actual": 7.85056,
+      "persistence": 7.78333,
+      "station": "Asyut",
+      "period": "2010-07-07",
+      "Ridge": 7.73164,
+      "ExtraTrees": 7.72087,
+      "MLP": 7.75076
+    },
+    {
+      "actual": 7.92667,
+      "persistence": 7.85056,
+      "station": "Asyut",
+      "period": "2010-07-08",
+      "Ridge": 7.76141,
+      "ExtraTrees": 7.85954,
+      "MLP": 7.78251
+    },
+    {
+      "actual": 7.70417,
+      "persistence": 7.92667,
+      "station": "Asyut",
+      "period": "2010-07-09",
+      "Ridge": 7.79557,
+      "ExtraTrees": 7.80475,
+      "MLP": 7.81334
+    },
+    {
+      "actual": 7.68667,
+      "persistence": 7.70417,
+      "station": "Asyut",
+      "period": "2010-07-10",
+      "Ridge": 7.67321,
+      "ExtraTrees": 7.75301,
+      "MLP": 7.7024
+    },
+    {
+      "actual": 7.29306,
+      "persistence": 7.68667,
+      "station": "Asyut",
+      "period": "2010-07-11",
+      "Ridge": 7.65786,
+      "ExtraTrees": 7.72964,
+      "MLP": 7.6906
+    },
+    {
+      "actual": 6.79833,
+      "persistence": 7.29306,
+      "station": "Asyut",
+      "period": "2010-07-12",
+      "Ridge": 7.44544,
+      "ExtraTrees": 7.41968,
+      "MLP": 7.4868
+    },
+    {
+      "actual": 6.7975,
+      "persistence": 6.79833,
+      "station": "Asyut",
+      "period": "2010-07-13",
+      "Ridge": 7.17985,
+      "ExtraTrees": 7.18304,
+      "MLP": 7.19437
+    },
+    {
+      "actual": 7.02944,
+      "persistence": 6.7975,
+      "station": "Asyut",
+      "period": "2010-07-14",
+      "Ridge": 7.17246,
+      "ExtraTrees": 7.18221,
+      "MLP": 7.18415
+    },
+    {
+      "actual": 7.47389,
+      "persistence": 7.02944,
+      "station": "Asyut",
+      "period": "2010-07-15",
+      "Ridge": 7.28661,
+      "ExtraTrees": 7.31592,
+      "MLP": 7.33345
+    },
+    {
+      "actual": 7.00333,
+      "persistence": 7.47389,
+      "station": "Asyut",
+      "period": "2010-07-16",
+      "Ridge": 7.51171,
+      "ExtraTrees": 7.49375,
+      "MLP": 7.56609
+    },
+    {
+      "actual": 6.54972,
+      "persistence": 7.00333,
+      "station": "Asyut",
+      "period": "2010-07-17",
+      "Ridge": 7.25777,
+      "ExtraTrees": 7.25497,
+      "MLP": 7.29582
+    },
+    {
+      "actual": 7.16528,
+      "persistence": 6.54972,
+      "station": "Asyut",
+      "period": "2010-07-18",
+      "Ridge": 7.01244,
+      "ExtraTrees": 7.19829,
+      "MLP": 6.97481
+    },
+    {
+      "actual": 7.63111,
+      "persistence": 7.16528,
+      "station": "Asyut",
+      "period": "2010-07-19",
+      "Ridge": 7.32634,
+      "ExtraTrees": 7.29524,
+      "MLP": 7.38681
+    },
+    {
+      "actual": 7.61639,
+      "persistence": 7.63111,
+      "station": "Asyut",
+      "period": "2010-07-20",
+      "Ridge": 7.56165,
+      "ExtraTrees": 7.59133,
+      "MLP": 7.62863
+    },
+    {
+      "actual": 7.685,
+      "persistence": 7.61639,
+      "station": "Asyut",
+      "period": "2010-07-21",
+      "Ridge": 7.54526,
+      "ExtraTrees": 7.58079,
+      "MLP": 7.61569
+    },
+    {
+      "actual": 7.57083,
+      "persistence": 7.685,
+      "station": "Asyut",
+      "period": "2010-07-22",
+      "Ridge": 7.57224,
+      "ExtraTrees": 7.71739,
+      "MLP": 7.63584
+    },
+    {
+      "actual": 7.46667,
+      "persistence": 7.05806,
+      "station": "Asyut",
+      "period": "2010-07-28",
+      "Ridge": 7.18582,
+      "ExtraTrees": 7.11258,
+      "MLP": 7.21978
+    },
+    {
+      "actual": 7.43694,
+      "persistence": 7.47417,
+      "station": "Asyut",
+      "period": "2010-08-10",
+      "Ridge": 7.25132,
+      "ExtraTrees": 7.44169,
+      "MLP": 7.31593
+    },
+    {
+      "actual": 7.37833,
+      "persistence": 7.43694,
+      "station": "Asyut",
+      "period": "2010-08-11",
+      "Ridge": 7.21883,
+      "ExtraTrees": 7.40195,
+      "MLP": 7.28296
+    },
+    {
+      "actual": 7.39,
+      "persistence": 7.37833,
+      "station": "Asyut",
+      "period": "2010-08-12",
+      "Ridge": 7.17498,
+      "ExtraTrees": 7.31073,
+      "MLP": 7.2377
+    },
+    {
+      "actual": 6.96528,
+      "persistence": 7.39,
+      "station": "Asyut",
+      "period": "2010-08-13",
+      "Ridge": 7.16774,
+      "ExtraTrees": 7.28998,
+      "MLP": 7.23264
+    },
+    {
+      "actual": 7.06667,
+      "persistence": 6.96528,
+      "station": "Asyut",
+      "period": "2010-08-14",
+      "Ridge": 6.93199,
+      "ExtraTrees": 6.99289,
+      "MLP": 6.97762
+    },
+    {
+      "actual": 6.3875,
+      "persistence": 7.06667,
+      "station": "Asyut",
+      "period": "2010-08-15",
+      "Ridge": 6.97138,
+      "ExtraTrees": 7.04968,
+      "MLP": 7.02387
+    },
+    {
+      "actual": 7.07806,
+      "persistence": 6.3875,
+      "station": "Asyut",
+      "period": "2010-08-16",
+      "Ridge": 6.60217,
+      "ExtraTrees": 6.63749,
+      "MLP": 6.60766
+    },
+    {
+      "actual": 6.91806,
+      "persistence": 7.07806,
+      "station": "Asyut",
+      "period": "2010-08-17",
+      "Ridge": 6.94956,
+      "ExtraTrees": 7.02104,
+      "MLP": 7.00903
+    },
+    {
+      "actual": 6.78306,
+      "persistence": 6.91806,
+      "station": "Asyut",
+      "period": "2010-08-18",
+      "Ridge": 6.85173,
+      "ExtraTrees": 6.91073,
+      "MLP": 6.90608
+    },
+    {
+      "actual": 7.03472,
+      "persistence": 6.78306,
+      "station": "Asyut",
+      "period": "2010-08-19",
+      "Ridge": 6.76685,
+      "ExtraTrees": 6.80177,
+      "MLP": 6.82226
+    },
+    {
+      "actual": 6.9575,
+      "persistence": 7.03472,
+      "station": "Asyut",
+      "period": "2010-08-20",
+      "Ridge": 6.88416,
+      "ExtraTrees": 6.99535,
+      "MLP": 6.96389
+    },
+    {
+      "actual": 6.84944,
+      "persistence": 6.9575,
+      "station": "Asyut",
+      "period": "2010-08-21",
+      "Ridge": 6.82924,
+      "ExtraTrees": 6.88648,
+      "MLP": 6.91292
+    },
+    {
+      "actual": 7.21472,
+      "persistence": 6.84944,
+      "station": "Asyut",
+      "period": "2010-08-22",
+      "Ridge": 6.75806,
+      "ExtraTrees": 6.85053,
+      "MLP": 6.84376
+    },
+    {
+      "actual": 7.07722,
+      "persistence": 7.21472,
+      "station": "Asyut",
+      "period": "2010-08-23",
+      "Ridge": 6.93444,
+      "ExtraTrees": 7.02741,
+      "MLP": 7.0562
+    },
+    {
+      "actual": 6.96028,
+      "persistence": 7.07722,
+      "station": "Asyut",
+      "period": "2010-08-24",
+      "Ridge": 6.84761,
+      "ExtraTrees": 6.99315,
+      "MLP": 6.96693
+    },
+    {
+      "actual": 6.95389,
+      "persistence": 6.96028,
+      "station": "Asyut",
+      "period": "2010-08-25",
+      "Ridge": 6.77142,
+      "ExtraTrees": 6.91601,
+      "MLP": 6.89249
+    },
+    {
+      "actual": 7.05306,
+      "persistence": 6.95389,
+      "station": "Asyut",
+      "period": "2010-08-26",
+      "Ridge": 6.75298,
+      "ExtraTrees": 6.93588,
+      "MLP": 6.88318
+    },
+    {
+      "actual": 6.77222,
+      "persistence": 7.05306,
+      "station": "Asyut",
+      "period": "2010-08-27",
+      "Ridge": 6.78967,
+      "ExtraTrees": 7.00111,
+      "MLP": 6.93605
+    },
+    {
+      "actual": 7.01944,
+      "persistence": 6.77222,
+      "station": "Asyut",
+      "period": "2010-08-28",
+      "Ridge": 6.62741,
+      "ExtraTrees": 6.74771,
+      "MLP": 6.74513
+    },
+    {
+      "actual": 6.92889,
+      "persistence": 7.01944,
+      "station": "Asyut",
+      "period": "2010-08-29",
+      "Ridge": 6.74137,
+      "ExtraTrees": 6.96187,
+      "MLP": 6.90297
+    },
+    {
+      "actual": 6.83556,
+      "persistence": 6.92889,
+      "station": "Asyut",
+      "period": "2010-08-30",
+      "Ridge": 6.67849,
+      "ExtraTrees": 6.76495,
+      "MLP": 6.83042
+    },
+    {
+      "actual": 6.96222,
+      "persistence": 6.83556,
+      "station": "Asyut",
+      "period": "2010-08-31",
+      "Ridge": 6.61407,
+      "ExtraTrees": 6.73685,
+      "MLP": 6.75598
+    },
+    {
+      "actual": 6.76917,
+      "persistence": 6.96222,
+      "station": "Asyut",
+      "period": "2010-09-01",
+      "Ridge": 6.66469,
+      "ExtraTrees": 6.95128,
+      "MLP": 6.83161
+    },
+    {
+      "actual": 6.78778,
+      "persistence": 6.76917,
+      "station": "Asyut",
+      "period": "2010-09-02",
+      "Ridge": 6.54793,
+      "ExtraTrees": 6.73015,
+      "MLP": 6.68916
+    },
+    {
+      "actual": 6.91333,
+      "persistence": 6.78778,
+      "station": "Asyut",
+      "period": "2010-09-03",
+      "Ridge": 6.54186,
+      "ExtraTrees": 6.76169,
+      "MLP": 6.69111
+    },
+    {
+      "actual": 6.875,
+      "persistence": 6.91333,
+      "station": "Asyut",
+      "period": "2010-09-04",
+      "Ridge": 6.59168,
+      "ExtraTrees": 6.80679,
+      "MLP": 6.76603
+    },
+    {
+      "actual": 7.03222,
+      "persistence": 6.875,
+      "station": "Asyut",
+      "period": "2010-09-05",
+      "Ridge": 6.55568,
+      "ExtraTrees": 6.84351,
+      "MLP": 6.72917
+    },
+    {
+      "actual": 6.82639,
+      "persistence": 7.03222,
+      "station": "Asyut",
+      "period": "2010-09-06",
+      "Ridge": 6.62195,
+      "ExtraTrees": 6.99682,
+      "MLP": 6.82574
+    },
+    {
+      "actual": 6.52944,
+      "persistence": 6.82639,
+      "station": "Asyut",
+      "period": "2010-09-07",
+      "Ridge": 6.49819,
+      "ExtraTrees": 6.70149,
+      "MLP": 6.67468
+    },
+    {
+      "actual": 6.53833,
+      "persistence": 6.52944,
+      "station": "Asyut",
+      "period": "2010-09-08",
+      "Ridge": 6.3267,
+      "ExtraTrees": 6.57954,
+      "MLP": 6.46151
+    },
+    {
+      "actual": 6.83028,
+      "persistence": 6.53833,
+      "station": "Asyut",
+      "period": "2010-09-09",
+      "Ridge": 6.3152,
+      "ExtraTrees": 6.56139,
+      "MLP": 6.45699
+    },
+    {
+      "actual": 6.81056,
+      "persistence": 6.83028,
+      "station": "Asyut",
+      "period": "2010-09-10",
+      "Ridge": 6.45178,
+      "ExtraTrees": 6.69065,
+      "MLP": 6.64557
+    },
+    {
+      "actual": 6.61083,
+      "persistence": 6.81056,
+      "station": "Asyut",
+      "period": "2010-09-11",
+      "Ridge": 6.42524,
+      "ExtraTrees": 6.63202,
+      "MLP": 6.62161
+    },
+    {
+      "actual": 6.66472,
+      "persistence": 6.61083,
+      "station": "Asyut",
+      "period": "2010-09-12",
+      "Ridge": 6.30448,
+      "ExtraTrees": 6.21436,
+      "MLP": 6.47491
+    },
+    {
+      "actual": 6.605,
+      "persistence": 6.66472,
+      "station": "Asyut",
+      "period": "2010-09-13",
+      "Ridge": 6.3164,
+      "ExtraTrees": 6.43035,
+      "MLP": 6.50124
+    },
+    {
+      "actual": 6.68722,
+      "persistence": 6.605,
+      "station": "Asyut",
+      "period": "2010-09-14",
+      "Ridge": 6.26885,
+      "ExtraTrees": 6.44176,
+      "MLP": 6.45013
+    },
+    {
+      "actual": 6.57778,
+      "persistence": 6.68722,
+      "station": "Asyut",
+      "period": "2010-09-15",
+      "Ridge": 6.29556,
+      "ExtraTrees": 6.54411,
+      "MLP": 6.49589
+    },
+    {
+      "actual": 6.405,
+      "persistence": 6.57778,
+      "station": "Asyut",
+      "period": "2010-09-16",
+      "Ridge": 6.22197,
+      "ExtraTrees": 6.49166,
+      "MLP": 6.41098
+    },
+    {
+      "actual": 6.38306,
+      "persistence": 6.405,
+      "station": "Asyut",
+      "period": "2010-09-17",
+      "Ridge": 6.11522,
+      "ExtraTrees": 6.32788,
+      "MLP": 6.28255
+    },
+    {
+      "actual": 6.35889,
+      "persistence": 6.38306,
+      "station": "Asyut",
+      "period": "2010-09-18",
+      "Ridge": 6.08741,
+      "ExtraTrees": 6.31277,
+      "MLP": 6.25781
+    },
+    {
+      "actual": 6.09972,
+      "persistence": 6.35889,
+      "station": "Asyut",
+      "period": "2010-09-19",
+      "Ridge": 6.05844,
+      "ExtraTrees": 6.3123,
+      "MLP": 6.23158
+    },
+    {
+      "actual": 6.26861,
+      "persistence": 6.09972,
+      "station": "Asyut",
+      "period": "2010-09-20",
+      "Ridge": 5.9065,
+      "ExtraTrees": 6.04172,
+      "MLP": 6.03711
+    },
+    {
+      "actual": 5.7775,
+      "persistence": 6.26861,
+      "station": "Asyut",
+      "period": "2010-09-21",
+      "Ridge": 5.97857,
+      "ExtraTrees": 6.22235,
+      "MLP": 6.15035
+    },
+    {
+      "actual": 6.04778,
+      "persistence": 5.7775,
+      "station": "Asyut",
+      "period": "2010-09-22",
+      "Ridge": 5.7053,
+      "ExtraTrees": 5.86449,
+      "MLP": 5.83354
+    },
+    {
+      "actual": 5.87194,
+      "persistence": 6.04778,
+      "station": "Asyut",
+      "period": "2010-09-23",
+      "Ridge": 5.83046,
+      "ExtraTrees": 5.9154,
+      "MLP": 5.97231
+    },
+    {
+      "actual": 5.23972,
+      "persistence": 5.87194,
+      "station": "Asyut",
+      "period": "2010-09-24",
+      "Ridge": 5.72222,
+      "ExtraTrees": 5.84274,
+      "MLP": 5.85272
+    },
+    {
+      "actual": 5.78028,
+      "persistence": 5.23972,
+      "station": "Asyut",
+      "period": "2010-09-25",
+      "Ridge": 5.37519,
+      "ExtraTrees": 5.62759,
+      "MLP": 5.47897
+    },
+    {
+      "actual": 5.58278,
+      "persistence": 5.78028,
+      "station": "Asyut",
+      "period": "2010-09-26",
+      "Ridge": 5.64188,
+      "ExtraTrees": 5.83196,
+      "MLP": 5.76962
+    },
+    {
+      "actual": 5.37917,
+      "persistence": 5.14917,
+      "station": "Asyut",
+      "period": "2010-10-06",
+      "Ridge": 5.15309,
+      "ExtraTrees": 5.15832,
+      "MLP": 5.21788
+    },
+    {
+      "actual": 5.56194,
+      "persistence": 5.37917,
+      "station": "Asyut",
+      "period": "2010-10-07",
+      "Ridge": 5.25801,
+      "ExtraTrees": 5.36917,
+      "MLP": 5.36304
+    },
+    {
+      "actual": 5.47361,
+      "persistence": 5.56194,
+      "station": "Asyut",
+      "period": "2010-10-08",
+      "Ridge": 5.3383,
+      "ExtraTrees": 5.46199,
+      "MLP": 5.47229
+    },
+    {
+      "actual": 5.2025,
+      "persistence": 5.47361,
+      "station": "Asyut",
+      "period": "2010-10-09",
+      "Ridge": 5.27683,
+      "ExtraTrees": 5.33888,
+      "MLP": 5.39538
+    },
+    {
+      "actual": 5.47028,
+      "persistence": 5.2025,
+      "station": "Asyut",
+      "period": "2010-10-10",
+      "Ridge": 5.11982,
+      "ExtraTrees": 5.17347,
+      "MLP": 5.18678
+    },
+    {
+      "actual": 5.35111,
+      "persistence": 5.47028,
+      "station": "Asyut",
+      "period": "2010-10-11",
+      "Ridge": 5.24491,
+      "ExtraTrees": 5.31102,
+      "MLP": 5.35912
+    },
+    {
+      "actual": 5.60444,
+      "persistence": 5.35111,
+      "station": "Asyut",
+      "period": "2010-10-12",
+      "Ridge": 5.16762,
+      "ExtraTrees": 5.25389,
+      "MLP": 5.25815
+    },
+    {
+      "actual": 5.36306,
+      "persistence": 5.60444,
+      "station": "Asyut",
+      "period": "2010-10-13",
+      "Ridge": 5.28538,
+      "ExtraTrees": 5.27962,
+      "MLP": 5.42055
+    },
+    {
+      "actual": 4.98667,
+      "persistence": 5.36306,
+      "station": "Asyut",
+      "period": "2010-10-14",
+      "Ridge": 5.14437,
+      "ExtraTrees": 5.27164,
+      "MLP": 5.2335
+    },
+    {
+      "actual": 4.43639,
+      "persistence": 4.47972,
+      "station": "Asyut",
+      "period": "2010-11-09",
+      "Ridge": 4.35591,
+      "ExtraTrees": 4.38824,
+      "MLP": 4.34431
+    },
+    {
+      "actual": 4.29889,
+      "persistence": 4.43639,
+      "station": "Asyut",
+      "period": "2010-11-10",
+      "Ridge": 4.3233,
+      "ExtraTrees": 4.33598,
+      "MLP": 4.30733
+    },
+    {
+      "actual": 4.06222,
+      "persistence": 4.29889,
+      "station": "Asyut",
+      "period": "2010-11-11",
+      "Ridge": 4.24164,
+      "ExtraTrees": 4.13067,
+      "MLP": 4.21415
+    },
+    {
+      "actual": 4.0575,
+      "persistence": 4.06222,
+      "station": "Asyut",
+      "period": "2010-11-12",
+      "Ridge": 4.10831,
+      "ExtraTrees": 3.95015,
+      "MLP": 4.06179
+    },
+    {
+      "actual": 4.19472,
+      "persistence": 4.0575,
+      "station": "Asyut",
+      "period": "2010-11-13",
+      "Ridge": 4.09659,
+      "ExtraTrees": 3.9888,
+      "MLP": 4.04839
+    },
+    {
+      "actual": 3.81722,
+      "persistence": 4.19472,
+      "station": "Asyut",
+      "period": "2010-11-14",
+      "Ridge": 4.15937,
+      "ExtraTrees": 4.10839,
+      "MLP": 4.12011
+    },
+    {
+      "actual": 3.57028,
+      "persistence": 3.81722,
+      "station": "Asyut",
+      "period": "2010-11-15",
+      "Ridge": 3.95305,
+      "ExtraTrees": 3.97496,
+      "MLP": 3.89034
+    },
+    {
+      "actual": 4.04778,
+      "persistence": 3.57028,
+      "station": "Asyut",
+      "period": "2010-11-16",
+      "Ridge": 3.81528,
+      "ExtraTrees": 3.95493,
+      "MLP": 3.76361
+    },
+    {
+      "actual": 4.09083,
+      "persistence": 4.04778,
+      "station": "Asyut",
+      "period": "2010-11-17",
+      "Ridge": 4.05684,
+      "ExtraTrees": 3.97354,
+      "MLP": 4.00201
+    },
+    {
+      "actual": 3.86194,
+      "persistence": 4.09083,
+      "station": "Asyut",
+      "period": "2010-11-18",
+      "Ridge": 4.0713,
+      "ExtraTrees": 4.04308,
+      "MLP": 4.01808
+    },
+    {
+      "actual": 4.00111,
+      "persistence": 3.86194,
+      "station": "Asyut",
+      "period": "2010-11-19",
+      "Ridge": 3.94371,
+      "ExtraTrees": 3.85193,
+      "MLP": 3.87159
+    },
+    {
+      "actual": 4.06361,
+      "persistence": 4.00111,
+      "station": "Asyut",
+      "period": "2010-11-20",
+      "Ridge": 4.00897,
+      "ExtraTrees": 3.95463,
+      "MLP": 3.94555
+    },
+    {
+      "actual": 3.83194,
+      "persistence": 4.06361,
+      "station": "Asyut",
+      "period": "2010-11-21",
+      "Ridge": 4.03435,
+      "ExtraTrees": 3.99548,
+      "MLP": 3.97381
+    },
+    {
+      "actual": 4.12389,
+      "persistence": 3.83194,
+      "station": "Asyut",
+      "period": "2010-11-22",
+      "Ridge": 3.90605,
+      "ExtraTrees": 3.84155,
+      "MLP": 3.82623
+    },
+    {
+      "actual": 4.12861,
+      "persistence": 4.12389,
+      "station": "Asyut",
+      "period": "2010-11-23",
+      "Ridge": 4.05201,
+      "ExtraTrees": 4.03858,
+      "MLP": 3.99218
+    },
+    {
+      "actual": 3.93639,
+      "persistence": 4.12861,
+      "station": "Asyut",
+      "period": "2010-11-24",
+      "Ridge": 4.04792,
+      "ExtraTrees": 4.05944,
+      "MLP": 3.98645
+    },
+    {
+      "actual": 3.75306,
+      "persistence": 3.93639,
+      "station": "Asyut",
+      "period": "2010-11-25",
+      "Ridge": 3.94104,
+      "ExtraTrees": 3.8917,
+      "MLP": 3.86307
+    },
+    {
+      "actual": 3.76306,
+      "persistence": 3.75306,
+      "station": "Asyut",
+      "period": "2010-11-26",
+      "Ridge": 3.83906,
+      "ExtraTrees": 3.80704,
+      "MLP": 3.7452
+    },
+    {
+      "actual": 3.85722,
+      "persistence": 3.76306,
+      "station": "Asyut",
+      "period": "2010-11-27",
+      "Ridge": 3.83852,
+      "ExtraTrees": 3.82443,
+      "MLP": 3.74324
+    },
+    {
+      "actual": 3.51417,
+      "persistence": 3.85722,
+      "station": "Asyut",
+      "period": "2010-11-28",
+      "Ridge": 3.88228,
+      "ExtraTrees": 3.88422,
+      "MLP": 3.79185
+    },
+    {
+      "actual": 3.645,
+      "persistence": 3.51417,
+      "station": "Asyut",
+      "period": "2010-11-29",
+      "Ridge": 3.69752,
+      "ExtraTrees": 3.46555,
+      "MLP": 3.57902
+    },
+    {
+      "actual": 4.05778,
+      "persistence": 3.645,
+      "station": "Asyut",
+      "period": "2010-11-30",
+      "Ridge": 3.761,
+      "ExtraTrees": 3.6751,
+      "MLP": 3.64999
+    },
+    {
+      "actual": 3.95083,
+      "persistence": 4.05778,
+      "station": "Asyut",
+      "period": "2010-12-01",
+      "Ridge": 3.97228,
+      "ExtraTrees": 3.8192,
+      "MLP": 3.8899
+    },
+    {
+      "actual": 3.92722,
+      "persistence": 3.95083,
+      "station": "Asyut",
+      "period": "2010-12-02",
+      "Ridge": 3.91187,
+      "ExtraTrees": 3.82225,
+      "MLP": 3.81901
+    },
+    {
+      "actual": 4.01861,
+      "persistence": 3.92722,
+      "station": "Asyut",
+      "period": "2010-12-03",
+      "Ridge": 3.89535,
+      "ExtraTrees": 3.83878,
+      "MLP": 3.7982
+    },
+    {
+      "actual": 3.65778,
+      "persistence": 4.01861,
+      "station": "Asyut",
+      "period": "2010-12-04",
+      "Ridge": 3.93927,
+      "ExtraTrees": 3.84328,
+      "MLP": 3.84643
+    },
+    {
+      "actual": 3.53222,
+      "persistence": 3.65778,
+      "station": "Asyut",
+      "period": "2010-12-05",
+      "Ridge": 3.74682,
+      "ExtraTrees": 3.55554,
+      "MLP": 3.62427
+    },
+    {
+      "actual": 4.01667,
+      "persistence": 3.53222,
+      "station": "Asyut",
+      "period": "2010-12-06",
+      "Ridge": 3.67777,
+      "ExtraTrees": 3.35717,
+      "MLP": 3.54312
+    },
+    {
+      "actual": 3.76389,
+      "persistence": 4.01667,
+      "station": "Asyut",
+      "period": "2010-12-07",
+      "Ridge": 3.92819,
+      "ExtraTrees": 3.81877,
+      "MLP": 3.82724
+    },
+    {
+      "actual": 3.81333,
+      "persistence": 3.76389,
+      "station": "Asyut",
+      "period": "2010-12-08",
+      "Ridge": 3.79312,
+      "ExtraTrees": 3.66559,
+      "MLP": 3.67041
+    },
+    {
+      "actual": 3.455,
+      "persistence": 3.81333,
+      "station": "Asyut",
+      "period": "2010-12-09",
+      "Ridge": 3.81647,
+      "ExtraTrees": 3.63311,
+      "MLP": 3.69467
+    },
+    {
+      "actual": 3.82556,
+      "persistence": 3.455,
+      "station": "Asyut",
+      "period": "2010-12-10",
+      "Ridge": 3.62671,
+      "ExtraTrees": 3.33065,
+      "MLP": 3.47513
+    },
+    {
+      "actual": 2.03556,
+      "persistence": 3.82556,
+      "station": "Asyut",
+      "period": "2010-12-11",
+      "Ridge": 3.81865,
+      "ExtraTrees": 3.69914,
+      "MLP": 3.69201
+    },
+    {
+      "actual": 2.09639,
+      "persistence": 2.03556,
+      "station": "Asyut",
+      "period": "2010-12-12",
+      "Ridge": 2.88029,
+      "ExtraTrees": 2.67885,
+      "MLP": 3.02862
+    },
+    {
+      "actual": 3.85611,
+      "persistence": 2.09639,
+      "station": "Asyut",
+      "period": "2010-12-13",
+      "Ridge": 2.91071,
+      "ExtraTrees": 2.70793,
+      "MLP": 3.03501
+    },
+    {
+      "actual": 3.92528,
+      "persistence": 3.85611,
+      "station": "Asyut",
+      "period": "2010-12-14",
+      "Ridge": 3.83041,
+      "ExtraTrees": 3.73719,
+      "MLP": 3.69709
+    },
+    {
+      "actual": 3.77778,
+      "persistence": 3.92528,
+      "station": "Asyut",
+      "period": "2010-12-15",
+      "Ridge": 3.86576,
+      "ExtraTrees": 3.79507,
+      "MLP": 3.73455
+    },
+    {
+      "actual": 3.83139,
+      "persistence": 3.53694,
+      "station": "Asyut",
+      "period": "2010-12-18",
+      "Ridge": 3.66169,
+      "ExtraTrees": 3.56112,
+      "MLP": 3.4918
+    },
+    {
+      "actual": 3.71083,
+      "persistence": 3.83139,
+      "station": "Asyut",
+      "period": "2010-12-19",
+      "Ridge": 3.81604,
+      "ExtraTrees": 3.7413,
+      "MLP": 3.66503
+    },
+    {
+      "actual": 3.55528,
+      "persistence": 3.71083,
+      "station": "Asyut",
+      "period": "2010-12-20",
+      "Ridge": 3.75351,
+      "ExtraTrees": 3.64168,
+      "MLP": 3.59016
+    },
+    {
+      "actual": 3.65194,
+      "persistence": 3.55528,
+      "station": "Asyut",
+      "period": "2010-12-21",
+      "Ridge": 3.67295,
+      "ExtraTrees": 3.584,
+      "MLP": 3.49458
+    },
+    {
+      "actual": 3.57472,
+      "persistence": 3.65194,
+      "station": "Asyut",
+      "period": "2010-12-22",
+      "Ridge": 3.72465,
+      "ExtraTrees": 3.61257,
+      "MLP": 3.55019
+    }
+  ]
+}
