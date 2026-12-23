@@ -6,7 +6,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from threading import Thread
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 
 def exercise(page, width):
@@ -17,7 +17,7 @@ def exercise(page, width):
     page.wait_for_selector("article b")
     assert page.locator("article").count()==4
     page.locator('select').first.select_option(index=1)
-    page.wait_for_function("location.hash.startsWith('#1-')")
+    page.wait_for_url("**/#1-*")
     page.reload(wait_until="networkidle")
     page.wait_for_selector("tbody tr")
     assert page.locator("select").first.evaluate("el=>el.selectedIndex")==1
@@ -28,12 +28,30 @@ def exercise(page, width):
         page.click("#export")
     assert download.value.suggested_filename.endswith(".csv")
     page.click("#reset")
-    page.wait_for_function("document.querySelector('select').selectedIndex===0")
+    expect(page.locator("select").first).to_have_js_property("selectedIndex",0)
     page.evaluate("window.scrollTo(0,0)")
     assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
     if os.getenv("CAPTURE") and width == 1280:
         page.screenshot(path="docs/images/live.png",full_page=True)
+    page.goto(f"http://127.0.0.1:{http.server_port}/wisal.html",wait_until="networkidle")
+    page.wait_for_selector("#slots button")
+    assert page.locator("#day option").count()==313
+    page.locator("#slots button").first.click()
+    assert page.locator("#reveal").is_disabled()
+    page.select_option("#policy","4")
+    page.click("#reveal")
+    assert page.locator("#bars div").count()==7
+    with page.expect_download():
+        page.click("#save")
+    page.click("#reveal")
+    page.select_option("#station","Asyut")
+    expect(page.locator("#day option")).to_have_count(276)
+    assert not errors, errors
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    if os.getenv("CAPTURE"):
+        page.evaluate("window.scrollTo(0,0)")
+        page.screenshot(path=f"../wisal{width}.png",full_page=True)
 
 
 if __name__ == "__main__":

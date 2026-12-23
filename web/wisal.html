@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>وِصال | مختبر المهندسين العسكريين للإغاثة</title>
+<link rel="stylesheet" href="wisal.css"><script type="module" src="wisal.mjs"></script>
+<header><div class="brand"><span>≋</span> وِصال</div><b>تمرين هندسة الإغاثة</b><button id="brief">دليل التمرين</button><a href="./">سَنَد ↗</a></header>
+<main>
+<div class="intro"><div><small>محاكاة مستقلة لتدريب المهندسين العسكريين على مواجهة السيول</small>
+<h1>ثمان ساعات لإنقاذ الحوض</h1></div>
+<div class="pick"><select id="station" aria-label="محطة الإشعاع"><option value="Aswan">أسوان</option><option value="Asyut">أسيوط</option></select>
+<select id="day" aria-label="تاريخ التدريب"></select><button id="shuffle">يوم آخر ↻</button></div></div>
+<div class="console">
+<div class="stage">
+<div class="sceneHead"><span id="mode">توقّع قبل التشغيل</span><b id="clock" dir="ltr"></b></div>
+<svg viewBox="0 0 680 340" role="img" aria-label="رسم هندسي لمحطة الطاقة وحوض التجميع وطلمبة النزح" direction="ltr">
+<defs>
+<pattern id="grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 0L40 20M40 0L0 20" stroke="#314446" stroke-width=".55"/></pattern>
+<pattern id="cells" width="24" height="17" patternUnits="userSpaceOnUse"><rect width="24" height="17" fill="#224e5b" stroke="#9ed0cc"/></pattern>
+<linearGradient id="liquid" x2="0" y2="1"><stop stop-color="#40dacb"/><stop offset="1" stop-color="#117388"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#f7df98"/><stop offset=".6" stop-color="#c5953d"/><stop offset="1" stop-color="#694725"/></linearGradient>
+</defs>
+<rect width="680" height="340" fill="url(#grid)"/>
+<path d="M18 201L348 54L664 193L329 334Z" fill="#1b3032" stroke="#52696a"/>
+<g fill="none" stroke-linejoin="round">
+<path d="M95 159v-66M186 195v-55M259 159v-52" stroke="#698283" stroke-width="7"/>
+<path d="M95 159v-66M186 195v-55M259 159v-52" stroke="#d0ddd4" stroke-width="2"/>
+<path d="M92 151L178 192L298 140L374 174L451 142" stroke="#d8b062" stroke-width="3" stroke-dasharray="6 4"/>
+</g>
+<g transform="matrix(1 .43 -.82 .65 130 38)"><rect width="168" height="102" fill="url(#cells)" stroke="#dfe8da" stroke-width="3"/></g>
+<g transform="translate(70 205)">
+<path d="M0 0l46 -22 85 35 -46 22z" fill="#7d9492"/><path d="M85 35l46 -22v56l-46 22" fill="#223d40" stroke="#7d9492"/>
+<path d="M0 0l85 35v56L0 56Z" fill="#102226" stroke="#94a7a4"/>
+<g transform="matrix(1 .41 0 1 8 14)"><rect width="68" height="24" fill="#263c40"/><rect id="battery" width="40" height="24" fill="#edc467"/></g></g>
+<g transform="translate(334 142)">
+<path d="M0 0L147 -67L292 -2L145 66V187L0 121Z" fill="#172327" stroke="#799393"/>
+<path d="M292 -2V118L145 187V66Z" fill="#0c2024" stroke="#799393"/>
+<g id="water"></g>
+<path d="M0 0L147 -67L292 -2L145 66Z" fill="none" stroke="#d2e1db" stroke-width="4"/>
+<path d="M145 66V187M0 0V121M292 -2V118" stroke="#c1d5d3" stroke-width="2"/>
+<path d="M13 28v82" stroke="white" stroke-width="12" stroke-dasharray="2 10"/>
+</g>
+<path d="M470 242V161L340 218H282L227 247V306" stroke="#0a191a" stroke-width="22" fill="none"/>
+<path d="M470 242V161L340 218H282L227 247V306" stroke="#769899" stroke-width="14" fill="none"/>
+<path id="flow" d="M470 242V161L340 218H282L227 247V306" stroke="#9ffff6" stroke-dasharray="10 9" stroke-width="5" fill="none"/>
+<g transform="translate(287 192)"><rect width="62" height="50" fill="url(#metal)" rx="12"/><ellipse cx="6" cy="25" rx="18" ry="25" fill="#392f20" stroke="#e6b455" stroke-width="5"/><circle cx="6" cy="25" r="7" fill="#e3b460"/><path d="M32 6v37M41 6v37M50 6v37" stroke="#584020" stroke-width="3"/></g>
+<g fill="#ecf9f2" font-size="15" font-family="monospace">
+<text x="28" y="30" id="pv"></text><text x="38" y="316" id="soc"></text>
+<text x="472" y="45" id="tank"></text><text x="260" y="282" id="pump"></text></g>
+</svg>
+<div class="scrub"><button id="play">▶ تشغيل</button><input type="range" min="0" max="7" value="1" id="hour" aria-label="ساعة المحاكاة"><span id="activity"></span></div>
+</div>
+<aside>
+<small>موجز المهمة &nbsp; / &nbsp; 09:00</small>
+<h2 id="headline">التيار مقطوع. اضبط الوردية.</h2>
+<p id="hint">اختار ٣ ساعات نزح وساعة لصيانة المعدات. اضغط أي ساعة تحت لتغيير المهمة. هدفك أقل خسارة قبل نهاية الوردية.</p>
+<label for="policy">خطة البداية</label>
+<select id="policy"><option value="0">النزح المبكر</option><option value="1">منتصف النهار</option><option value="2">أفضل ثابت تاريخي</option><option value="3">تنبؤ الأشجار</option><option value="4" selected>٢٥ يومًا مشابهًا</option></select>
+<div id="status" aria-live="polite"></div><button id="reveal" class="primary">ثبّت القرار واكشف النتيجة ←</button>
+<div id="result" hidden><div id="bars"></div><button id="save">تنزيل سجل التمرين ↓</button></div>
+</aside></div>
+<section class="strip"><div class="line"><h2>توزيع الوردية</h2><span id="unit">طاقة شمسية متوقعة · ك.و.س</span></div>
+<div id="slots" dir="ltr"></div>
+<div class="line muted"><span>الأرقام أسفل الساعات هي تدفّق المياه المفترض بالمتر المكعب</span><span id="key">اضغط للتبديل بين راحة ونزح وصيانة</span></div>
+</section>
+<footer>قياسات إشعاع من هيئة الأرصاد المصرية · المياه والمعدات افتراضية · تجربة تعليمية مستقلة بلا اعتماد عسكري <a href="https://github.com/Mustafa-elsherif/SanadGrid-EG">Mustafa ElSherif ↗</a></footer>
+</main>
+<dialog id="guide"><button id="close">إغلاق ×</button><h2>كيف تحسم الوردية؟</h2>
+<p>الحوض فيه ١٢ م³ ويسع ٢٤. مع كل ساعة تدخل كمية مفترضة من المياه. الطلمبة تطلب ٢٫٤ ك.و.س وتسحب ٥ م³ لكل ك.و.س متاحة لها. الفائض بعد النزح ينسكب. الصيانة تحتاج ١٫٦ ك.و.س. الإضاءة والأحمال الأساسية لها الأولوية.</p>
+<p>الألواح ٤ كيلووات والبطارية ٢ ك.و.س وتبدأ بشحنة ٠٫٦. الجدول مبني على قراءات متاحة لغاية ٩ صباحًا بتوقيت المصدر. العرض قبل كشف النتيجة يستخدم توقع الأشجار لكل الخطط.</p>
+<p>نقاط الخسارة = المياه الباقية + ٤ × الانسكاب + ١٥ × عجز الطاقة الأساسية + ٨ × عجز الصيانة. الأوزان افتراضية والأقل أفضل. بعد الكشف تقدر تقارن بخطة عارفة المستقبل، وهي حد نظري للتقييم فقط.</p>
+<p>الأيام من ٢٠١٠. مفيش بيانات عن فيضانات فعلية في التواريخ دي. المحاكاة للتعلم فقط.</p></dialog>
+</html>
