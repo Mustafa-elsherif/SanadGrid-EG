@@ -1,0 +1,14 @@
+work/
+_site/
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.key
+*.pem
+*.log
+*.zip
+.ipynb_checkpoints/
+dist/
+*.sqlite*
+.coverage
