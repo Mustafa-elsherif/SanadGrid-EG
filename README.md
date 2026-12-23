@@ -1,3 +1,30 @@
 # سَنَد · SanadGrid-EG
 
 Solar and battery sizing for Egyptian emergency relief workshops using measured Aswan and Asyut irradiation.
+
+**[Open the Arabic dashboard](https://mustafa-elsherif.github.io/SanadGrid-EG/)** · [Methods](docs/METHOD.md) · [Data provenance](docs/DATA.md) · [Reproduction](docs/RUNBOOK.md) · [Releases](https://github.com/Mustafa-elsherif/SanadGrid-EG/releases)
+
+نغطّي قد إيه من استهلاك ورشة إغاثة؟ اختبر ألواح شمسية وبطاريات لورشة متنقلة تبدأ يومها ببطارية فارغة. الاختيار من بيانات ما قبل ٢٠١٠ والتقييم على أيام ٢٠١٠ المكتملة.
+
+![Arabic planning dashboard](docs/images/live.png)
+
+## Default scenario
+
+A 6 kW array with 6 kWh of storage served 84.84% of the assumed 24 kWh daily load in the Aswan replay, versus 65.08% for PV alone at the same 24-point ceiling. The neural model reduced daily irradiation MAE from 0.2899 to 0.2702 kWh/m² on 552 station-days.
+
+كل كيلووات ألواح بثلاث نقاط، وكل كيلووات ساعة تخزين بنقطة. سيناريو هندسي افتراضي بلا أسعار فعلية أو بيانات عسكرية.
+
+## Explore the evidence
+
+- [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
+- [Run the model comparison](notebooks/02-models.ipynb) and examine [full diagnostics](results/models.json).
+- [Replay the decisions](notebooks/03-planning.ipynb) across [all 72 scenarios](results/scenarios.json). Change a control, share the URL or filter and download a CSV.
+- [Read the optimizer](lab/design.py) and [its regression tests](tests/test_design.py).
+
+## Quick start
+
+    python -m http.server 8000 --bind 127.0.0.1 --directory web
+
+Visit http://127.0.0.1:8000/. The interface runs on static files. The analysis uses Python, NumPy, pandas, SciPy and scikit-learn. [Rebuild everything](docs/RUNBOOK.md) to change the assumptions.
+
+Independent research prototype by [Mustafa ElSherif](https://github.com/Mustafa-elsherif). No institutional endorsement. [MIT](LICENSE) for original software. See [data terms](docs/DATA.md) for source material.
