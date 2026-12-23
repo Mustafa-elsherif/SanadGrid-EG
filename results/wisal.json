@@ -1,0 +1,275 @@
+{
+  "all": {
+    "station_days": 589,
+    "hourly_mae": 0.03896133276740238,
+    "analog_band_coverage": 0.6547113752122241,
+    "policies": {
+      "early": {
+        "loss": 19.2964,
+        "spill": 0.522,
+        "remaining": 16.8888,
+        "base_gap": 0.0017,
+        "shop_gap": 0.0368,
+        "p95": 39.675680000000014,
+        "delta_interval": [
+          7.314,
+          13.2142
+        ],
+        "wins": 2,
+        "losses": 587
+      },
+      "noon": {
+        "loss": 15.8667,
+        "spill": 2.0626,
+        "remaining": 6.5166,
+        "base_gap": 0.0028,
+        "shop_gap": 0.1323,
+        "p95": 25.555813,
+        "delta_interval": [
+          5.9638,
+          7.3491
+        ],
+        "wins": 3,
+        "losses": 586
+      },
+      "static": {
+        "loss": 9.225,
+        "spill": 0.0998,
+        "remaining": 8.5599,
+        "base_gap": 0.0031,
+        "shop_gap": 0.0273,
+        "p95": 17.39735460000001,
+        "delta_interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "trees": {
+        "loss": 9.1454,
+        "spill": 0.1037,
+        "remaining": 8.4592,
+        "base_gap": 0.0048,
+        "shop_gap": 0.0248,
+        "p95": 17.370149400000003,
+        "delta_interval": [
+          -0.2119,
+          0.0498
+        ],
+        "wins": 84,
+        "losses": 65
+      },
+      "analog": {
+        "loss": 9.1018,
+        "spill": 0.1128,
+        "remaining": 8.403,
+        "base_gap": 0.0029,
+        "shop_gap": 0.0255,
+        "p95": 16.987640600000006,
+        "delta_interval": [
+          -0.3083,
+          0.0521
+        ],
+        "wins": 79,
+        "losses": 59
+      },
+      "oracle": {
+        "loss": 8.7958,
+        "spill": 0.0885,
+        "remaining": 8.2765,
+        "base_gap": 0.0024,
+        "shop_gap": 0.0161,
+        "p95": 16.537580800000004,
+        "delta_interval": [
+          -0.7185,
+          -0.1975
+        ],
+        "wins": 120,
+        "losses": 0
+      }
+    }
+  },
+  "Aswan": {
+    "station_days": 313,
+    "hourly_mae": 0.042725798722044725,
+    "analog_band_coverage": 0.5115814696485623,
+    "policies": {
+      "early": {
+        "loss": 16.7615,
+        "spill": 0.0953,
+        "remaining": 16.2675,
+        "base_gap": 0.0013,
+        "shop_gap": 0.0116,
+        "p95": 26.1420224,
+        "delta_interval": [
+          6.4602,
+          11.6488
+        ],
+        "wins": 2,
+        "losses": 311
+      },
+      "noon": {
+        "loss": 14.7905,
+        "spill": 2.0023,
+        "remaining": 5.8958,
+        "base_gap": 0.0017,
+        "shop_gap": 0.1075,
+        "p95": 21.095198399999997,
+        "delta_interval": [
+          6.152,
+          8.0367
+        ],
+        "wins": 1,
+        "losses": 312
+      },
+      "static": {
+        "loss": 7.7231,
+        "spill": 0.0169,
+        "remaining": 7.5207,
+        "base_gap": 0.0027,
+        "shop_gap": 0.0118,
+        "p95": 10.523045799999998,
+        "delta_interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "trees": {
+        "loss": 7.9147,
+        "spill": 0.0169,
+        "remaining": 7.6731,
+        "base_gap": 0.0018,
+        "shop_gap": 0.0183,
+        "p95": 11.805507599999999,
+        "delta_interval": [
+          0.0698,
+          0.3418
+        ],
+        "wins": 6,
+        "losses": 50
+      },
+      "analog": {
+        "loss": 7.8769,
+        "spill": 0.0281,
+        "remaining": 7.6383,
+        "base_gap": 0.0022,
+        "shop_gap": 0.0117,
+        "p95": 12.052064799999997,
+        "delta_interval": [
+          0.032,
+          0.3058
+        ],
+        "wins": 4,
+        "losses": 48
+      },
+      "oracle": {
+        "loss": 7.6421,
+        "spill": 0.0128,
+        "remaining": 7.513,
+        "base_gap": 0.0002,
+        "shop_gap": 0.0094,
+        "p95": 10.417180799999997,
+        "delta_interval": [
+          -0.1273,
+          -0.0386
+        ],
+        "wins": 15,
+        "losses": 0
+      }
+    }
+  },
+  "Asyut": {
+    "station_days": 276,
+    "hourly_mae": 0.034692210144927536,
+    "analog_band_coverage": 0.8170289855072463,
+    "policies": {
+      "early": {
+        "loss": 22.1712,
+        "spill": 1.006,
+        "remaining": 17.5934,
+        "base_gap": 0.0021,
+        "shop_gap": 0.0653,
+        "p95": 44.3042,
+        "delta_interval": [
+          8.0086,
+          15.0739
+        ],
+        "wins": 0,
+        "losses": 276
+      },
+      "noon": {
+        "loss": 17.0873,
+        "spill": 2.1311,
+        "remaining": 7.2205,
+        "base_gap": 0.004,
+        "shop_gap": 0.1604,
+        "p95": 27.918431249999998,
+        "delta_interval": [
+          5.7276,
+          6.5809
+        ],
+        "wins": 2,
+        "losses": 274
+      },
+      "static": {
+        "loss": 10.9283,
+        "spill": 0.1938,
+        "remaining": 9.7384,
+        "base_gap": 0.0037,
+        "shop_gap": 0.045,
+        "p95": 20.1548385,
+        "delta_interval": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "trees": {
+        "loss": 10.541,
+        "spill": 0.2021,
+        "remaining": 9.3507,
+        "base_gap": 0.0082,
+        "shop_gap": 0.0323,
+        "p95": 20.935962,
+        "delta_interval": [
+          -0.7744,
+          -0.0781
+        ],
+        "wins": 78,
+        "losses": 15
+      },
+      "analog": {
+        "loss": 10.4909,
+        "spill": 0.209,
+        "remaining": 9.2703,
+        "base_gap": 0.0037,
+        "shop_gap": 0.0412,
+        "p95": 21.256052,
+        "delta_interval": [
+          -0.8644,
+          -0.1391
+        ],
+        "wins": 75,
+        "losses": 11
+      },
+      "oracle": {
+        "loss": 10.1042,
+        "spill": 0.1744,
+        "remaining": 9.1423,
+        "base_gap": 0.005,
+        "shop_gap": 0.0237,
+        "p95": 19.92759875,
+        "delta_interval": [
+          -1.4411,
+          -0.3097
+        ],
+        "wins": 105,
+        "losses": 0
+      }
+    }
+  }
+}
