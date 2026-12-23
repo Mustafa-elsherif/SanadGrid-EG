@@ -1,0 +1,14 @@
+{
+  "Aswan": {
+    "source": 61368,
+    "rejected": 10352,
+    "duplicate_rows": 0,
+    "days": 1383
+  },
+  "Asyut": {
+    "source": 59701,
+    "rejected": 491,
+    "duplicate_rows": 0,
+    "days": 2008
+  }
+}
