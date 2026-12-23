@@ -67,3 +67,8 @@ footer{padding:10px 0}
  .scrub{gap:8px}
 }
 @media(prefers-reduced-motion:reduce){#flow{animation:none}}
+#stress{margin-top:16px;padding:10px 16px;background:#19282b;border-right:3px solid var(--a)}
+#stress summary{cursor:pointer;color:var(--a)}
+#stress .pick{margin:10px 0;flex-wrap:wrap}
+#stress p{font-size:14px;color:var(--muted)}
+#stress select{margin-inline-start:5px}

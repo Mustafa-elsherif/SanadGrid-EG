@@ -10,6 +10,12 @@
 <h1>ثمان ساعات لإنقاذ الحوض</h1></div>
 <div class="pick"><select id="station" aria-label="محطة الإشعاع"><option value="Aswan">أسوان</option><option value="Asyut">أسيوط</option></select>
 <select id="day" aria-label="تاريخ التدريب"></select><button id="shuffle">يوم آخر ↻</button></div></div>
+<details id="stress"><summary>اختبار الضغط · غيّر المعدات وتوقيت السيل</summary>
+<div class="pick">
+<label>البطارية · ك.و.س <select id="capacity"><option>1</option><option selected>2</option><option>4</option></select></label>
+<label>الألواح · كيلووات <select id="panels"><option>3</option><option selected>4</option><option>5</option></select></label>
+<label>اندفاع المياه <select id="storm"><option>مبكر</option><option selected>قياسي</option><option>متأخر</option></select></label>
+</div><p>الخطط تفضل ثابتة حتى لو اتغيّرت المعدات. اختبر قدرتها على تحمّل المفاجآت. المقارنة النظرية بس هي اللي بتتحسب من جديد بعد الكشف.</p></details>
 <div class="console">
 <div class="stage">
 <div class="sceneHead"><span id="mode">توقّع قبل التشغيل</span><b id="clock" dir="ltr"></b></div>
@@ -55,7 +61,7 @@
 <h2 id="headline">التيار مقطوع. اضبط الوردية.</h2>
 <p id="hint">اختار ٣ ساعات نزح وساعة لصيانة المعدات. اضغط أي ساعة تحت لتغيير المهمة. هدفك أقل خسارة قبل نهاية الوردية.</p>
 <label for="policy">خطة البداية</label>
-<select id="policy"><option value="0">النزح المبكر</option><option value="1">منتصف النهار</option><option value="2">أفضل ثابت تاريخي</option><option value="3">تنبؤ الأشجار</option><option value="4" selected>٢٥ يومًا مشابهًا</option></select>
+<select id="policy"><option value="0">النزح المبكر</option><option value="1">منتصف النهار</option><option value="2">أفضل ثابت تاريخي</option><option value="3">تنبؤ الأشجار</option><option value="4" selected>٢٥ يومًا مشابهًا</option><option value="5">أقل ندم في أسوأ الظروف</option></select>
 <div id="status" aria-live="polite"></div><button id="reveal" class="primary">ثبّت القرار واكشف النتيجة ←</button>
 <div id="result" hidden><div id="bars"></div><button id="save">تنزيل سجل التمرين ↓</button></div>
 </aside></div>
@@ -67,7 +73,7 @@
 </main>
 <dialog id="guide"><button id="close">إغلاق ×</button><h2>كيف تحسم الوردية؟</h2>
 <p>الحوض فيه ١٢ م³ ويسع ٢٤. مع كل ساعة تدخل كمية مفترضة من المياه. الطلمبة تطلب ٢٫٤ ك.و.س وتسحب ٥ م³ لكل ك.و.س متاحة لها. الفائض بعد النزح ينسكب. الصيانة تحتاج ١٫٦ ك.و.س. الإضاءة والأحمال الأساسية لها الأولوية.</p>
-<p>الألواح ٤ كيلووات والبطارية ٢ ك.و.س وتبدأ بشحنة ٠٫٦. الجدول مبني على قراءات متاحة لغاية ٩ صباحًا بتوقيت المصدر. العرض قبل كشف النتيجة يستخدم توقع الأشجار لكل الخطط.</p>
+<p>في الوضع القياسي الألواح ٤ كيلووات والبطارية ٢ ك.و.س وتبدأ بشحنة ٠٫٦. الجدول مبني على قراءات متاحة لغاية ٩ صباحًا بتوقيت المصدر. العرض قبل كشف النتيجة يستخدم توقع الأشجار لكل الخطط.</p>
 <p>نقاط الخسارة = المياه الباقية + ٤ × الانسكاب + ١٥ × عجز الطاقة الأساسية + ٨ × عجز الصيانة. الأوزان افتراضية والأقل أفضل. بعد الكشف تقدر تقارن بخطة عارفة المستقبل، وهي حد نظري للتقييم فقط.</p>
-<p>الأيام من ٢٠١٠. مفيش بيانات عن فيضانات فعلية في التواريخ دي. المحاكاة للتعلم فقط.</p></dialog>
+<p>خطة أقل ندم تختار جدول يقلل أكبر متوسط فرق عن أفضل قرار ممكن عبر ٢٧ سيناريو على ٢٥ يومًا تاريخيًا مشابهًا. الأيام من ٢٠١٠. مفيش بيانات عن فيضانات فعلية في التواريخ دي. المحاكاة للتعلم فقط.</p></dialog>
 </html>

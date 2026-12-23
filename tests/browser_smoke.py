@@ -39,12 +39,20 @@ def exercise(page, width):
     assert page.locator("#day option").count()==313
     page.locator("#slots button").first.click()
     assert page.locator("#reveal").is_disabled()
-    page.select_option("#policy","4")
+    page.click("#stress summary")
+    page.select_option("#capacity","4")
+    page.select_option("#panels","3")
+    page.select_option("#storm",index=2)
+    page.select_option("#policy","5")
     page.click("#reveal")
-    assert page.locator("#bars div").count()==7
+    assert page.locator("#bars div").count()==8
     with page.expect_download():
         page.click("#save")
     page.click("#reveal")
+    page.select_option("#capacity","2")
+    page.select_option("#panels","4")
+    page.select_option("#storm",index=1)
+    page.click("#stress summary")
     page.select_option("#station","Asyut")
     expect(page.locator("#day option")).to_have_count(276)
     assert not errors, errors

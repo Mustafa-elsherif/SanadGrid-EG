@@ -26,3 +26,15 @@ for(const name of ['Aswan','Asyut'])test(name+' | independently check all decisi
    assert.ok(Math.abs(costs[ids[5]]-Math.min(...costs))<1e-7,day)
  }
 })
+test('reproduce all 27 minimax experiments from the client simulation',()=>{
+ const table=readFileSync('results/wisal_robust.csv','utf8').trim().split('\n').slice(1)
+ const robust=JSON.parse(readFileSync('web/robust.json'))
+ const days=Object.entries(robust).flatMap(([name,ids])=>JSON.parse(readFileSync('web/'+name+'.json')).map((r,i)=>[r[1],plans[ids[i]]]))
+ for(const row of table){
+   const [capacity,panels,timing,,loss]=row.split(',')
+   const profile=[5,9,7,4,3,2,1,0]
+   const storm=timing==='early'?profile.sort((a,b)=>b-a):timing==='late'?profile.reverse():profile
+   const value=days.reduce((sum,[ghi,p])=>sum+replay(ghi,p,{capacity:+capacity,panels:+panels,storm}).loss,0)
+   assert.ok(Math.abs(value/days.length-Number(loss))<.00001,row)
+ }
+})
