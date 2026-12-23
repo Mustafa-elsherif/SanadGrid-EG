@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wisal · Flood relief engineering</title>
+<style>
+@page{size:A3;margin:0}
+*{box-sizing:border-box;print-color-adjust:exact}
+body{margin:auto;background:#b9c7c2;font-family:Arial,sans-serif;color:#142f31}
+main{width:min(100%,1060px);background:#f5f2e8;margin:auto;border-top:14px solid #11887f;padding:4%}
+header,footer,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{font-weight:bold;font-size:17px;border-bottom:2px solid;padding-bottom:14px}
+header b{font-size:30px}h1{font-size:clamp(36px,6vw,66px);line-height:1.01;margin:28px 0 10px;letter-spacing:-.04em}
+p{font-size:18px;line-height:1.44}h2{font-size:22px;margin:18px 0 6px}
+.lead{font-size:22px}.screen{width:100%;display:block}
+.row{align-items:start;gap:28px}.row section{flex:1;min-width:0}
+.bar{display:grid;grid-template-columns:146px 1fr 52px;font-size:16px;margin:9px 0;gap:6px}
+i{display:block;background:#839692;height:15px}.bar:last-child i{background:#008678}
+footer{border-top:2px solid;margin-top:12px;padding-top:12px;justify-content:start}
+footer img{width:126px}small{font-size:14px;line-height:1.5}a{color:inherit}
+@media screen and (max-width:740px){.row{display:block}.row section{width:100%}header{font-size:12px}footer img{width:90px}.bar{font-size:14px;grid-template-columns:114px 1fr 45px}}
+@media print{main{width:100%;padding:12mm}.screen{max-height:154mm;object-fit:contain;background:#10181a}}
+</style>
+<main>
+<header><b>وِصال / WISAL</b><span>FLOOD RELIEF ENGINEERING</span><span>Mustafa ElSherif</span></header>
+<h1>Eight hours to drain a basin<br>on an uncertain solar supply</h1>
+<p class="lead" dir="rtl" lang="ar">تمرين هندسي مستقل لفرق الإغاثة العسكرية. اختَر ساعات النزح والصيانة قبل ما تعرف طاقة الشمس لباقي اليوم.</p>
+<a href="wisal.html"><img class="screen" src="wisal-screen.jpg" alt="Wisal simulator with storage, pump and hourly shift"></a>
+<div class="row"><section><h2>01 &nbsp; Decide before the sun arrives</h2>
+<p>At 09:00, assign three pump hours and one maintenance hour. Explore all 280 schedules. Score overflow, residual water and energy deficits.</p>
+<h2>02 &nbsp; Test the decision</h2>
+<p>Use the 25 closest historical mornings at the same station. For each schedule, measure the gap to the best outcome under every equipment and inflow scenario. Minimize the largest average gap.</p></section>
+<section><h2>03 &nbsp; Loss points · lower is better</h2>
+<small>Mean across 27 equally weighted simulation settings</small>
+<div class="bar"><span>Early pumping</span><i style="width:96.38%"></i><b>28.92</b></div><div class="bar"><span>Noon</span><i style="width:72.95%"></i><b>21.89</b></div><div class="bar"><span>Tree forecast</span><i style="width:58.26%"></i><b>17.48</b></div><div class="bar"><span>Similar mornings</span><i style="width:54.36%"></i><b>16.31</b></div><div class="bar"><span>Historical static</span><i style="width:47.70%"></i><b>14.31</b></div><div class="bar"><span>Minimax regret</span><i style="width:43.93%"></i><b>13.18</b></div>
+<p>Minimax reduced mean loss by 7.9% versus a fixed plan across the grid. Under nominal conditions it scored worse, 9.46 versus 9.23.</p></section></div>
+<footer><a href="https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html"><img src="wisal-qr.png" alt="Scan to run the simulation"></a><div><b>589 station-days · Aswan and Asyut · 2010</b><br>
+<small>Measured irradiation from Korany et al., EMA / PANGAEA, 2016, CC BY 3.0. Datasets 847368 and 847369. Models fitted before 2010. Exploratory evaluation. Storms and equipment are hypothetical. Independent, without institutional endorsement or field validation.</small><br>
+<a href="https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html">Run the drill ↗</a> · <a href="wisal-a3.pdf">Print PDF</a> · <a href="https://github.com/Mustafa-elsherif/SanadGrid-EG/blob/main/docs/WISAL.md">Methods and sources ↗</a></div></footer>
+</main></html>

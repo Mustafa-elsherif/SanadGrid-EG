@@ -1,6 +1,6 @@
 # وِصال | Flood relief engineering exercise
 
-[Start the drill](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html) · [Executed experiment](../notebooks/04-wisal.ipynb) · [Results](../results/wisal.json)
+[A3 exhibition poster](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal-poster.html) · [Start the drill](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html) · [Executed experiment](../notebooks/04-wisal.ipynb) · [Results](../results/wisal.json)
 
 ## A two-minute live demonstration
 
