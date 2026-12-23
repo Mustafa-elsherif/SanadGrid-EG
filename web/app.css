@@ -49,3 +49,22 @@ td,th{padding:10px;border-bottom:1px solid var(--edge)}
 th button{border:0;background:none;font-weight:bold;padding:3px}
 thead,tr:nth-child(even){background:#f5f8f9}
 footer{justify-content:space-between;padding:30px 0;font-size:14px}
+
+@media(max-width:860px){
+.grid{grid-template-columns:1fr}
+#cards,#filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+#controls{display:block}
+#reset{margin-top:12px;width:100%}
+.hero svg,nav span{display:none}
+nav strong{margin-left:auto}
+section,article{padding:14px}
+#cards,#filters,.grid{gap:9px}
+article b{font-size:26px}
+label,select{font-size:13px}
+select{padding:6px}
+.tools h2{width:100%}
+input{min-width:0;flex:1}
+#graph{overflow-x:auto}
+#graph svg{min-width:510px}
+}
+@media print{button,input,footer{display:none}body{background:white}header{color:black;background:white}.hero p,.hero small{color:black}section{break-inside:avoid}}
