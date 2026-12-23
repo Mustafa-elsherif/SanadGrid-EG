@@ -15,7 +15,12 @@ def candidates():
         "MLP": TransformedTargetRegressor(
             regressor=make_pipeline(
                 StandardScaler(),
-                MLPRegressor((24, 12), max_iter=1000, random_state=23, alpha=0.1),
+                MLPRegressor(
+                    hidden_layer_sizes=(24, 12),
+                    max_iter=1000,
+                    random_state=23,
+                    alpha=0.1,
+                ),
             ),
             transformer=StandardScaler(),
         ),
