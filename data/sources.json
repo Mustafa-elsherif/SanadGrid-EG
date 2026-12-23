@@ -1,0 +1,12 @@
+[
+  {
+    "station": "Aswan",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.847368?format=textfile",
+    "sha256": "a45f4367109aa3a44c7653aa8398479ef7a6dd6c44c336c006960b144b3b2ff8"
+  },
+  {
+    "station": "Asyut",
+    "url": "https://doi.pangaea.de/10.1594/PANGAEA.847369?format=textfile",
+    "sha256": "72b33d2baaccce53ed2b4f661356f8fe874256ceda0697baece05a7d1e0fbdf2"
+  }
+]
