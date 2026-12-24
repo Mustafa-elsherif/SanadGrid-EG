@@ -32,6 +32,26 @@ def exercise(page, width):
     page.evaluate("window.scrollTo(0,0)")
     assert page.evaluate("document.documentElement.scrollWidth") <= width
     assert not errors, errors
+    assert page.locator("html").get_attribute("lang") == "ar"
+    page.locator("thead button").first.click()
+    values = page.locator("article b").all_text_contents()
+    page.click("#language")
+    assert page.locator("html").get_attribute("dir") == "ltr"
+    assert "?lang=en" in page.url
+    assert page.locator("article b").all_text_contents() == values
+    assert page.locator("thead th").first.get_attribute("aria-sort") == "ascending"
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+    query = page.locator("tbody td").first.inner_text()
+    page.fill("#search", query)
+    with page.expect_download() as export:
+        page.click("#export")
+    assert query in export.value.path().read_text(encoding="utf-8-sig")
+    page.click("#language")
+    assert page.locator("tbody tr").count() > 0
+    assert page.locator("#search").input_value() == query
+    page.click("#reset")
+    page.evaluate("window.scrollTo(0,0)")
+    assert not errors, errors
     if os.getenv("CAPTURE") and width == 1280:
         page.screenshot(path="docs/images/live.png",full_page=True)
     page.goto(f"http://127.0.0.1:{http.server_port}/wisal.html",wait_until="networkidle")

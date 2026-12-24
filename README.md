@@ -1,5 +1,9 @@
 # سَنَد · SanadGrid-EG
 
+[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/SanadGrid-EG/) · [English dashboard](https://mustafa-elsherif.github.io/SanadGrid-EG/?lang=en)
+
+المنصة بتفتح بالعربي. تقدر تغيّر اللغة من غير ما تفقد السيناريو أو ترتيب الجدول أو بحثك. ملف CSV بيتنزّل بلغة العرض.
+
 **[Size solar and storage against recorded station days](https://mustafa-elsherif.github.io/SanadGrid-EG/)** · Change a scenario, inspect the paired values and export the matching records.
 
 Photo for context only · <a href="https://commons.wikimedia.org/wiki/File:Benban_Solar_Park.jpg">مجمّع بنبان، أسوان · ٢٩ يوليو ٢٠٢٠</a><br><span dir="ltr">Contains modified Copernicus Sentinel data 2020</span>. The figures below use the documented data and scenario assumptions.
