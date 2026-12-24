@@ -90,3 +90,12 @@ body,#slots b{font-family:Cairo,Arial,sans-serif}
 #bands em{position:absolute;left:50%;transform:translate(-50%,50%);width:9px;height:9px;border-radius:50%;background:#78ffe0;box-shadow:0 0 0 1px #10181a}
 #bands button[aria-pressed=true]{border-color:var(--w)}
 @media(max-width:780px){.evidence{grid-template-columns:1fr;gap:15px}.evidence figure{order:2}.evidence img{aspect-ratio:2;object-position:50% 60%}}
+
+header,.pick,.sceneHead{flex-wrap:wrap}
+html[lang=en] body{font-family:Arial,sans-serif;font-size:17px}
+html[lang=en] aside{border-right:none;border-left:1px solid var(--line)}
+html[lang=en] #policy{font-size:16px}
+header #language{font-size:16px;min-height:44px}
+.scrub button{white-space:nowrap}
+#bands button{font-size:15px}
+@media(max-width:680px){.sceneHead,.pick{gap:8px}#slots{grid-template-columns:repeat(4,minmax(0,1fr))}#slots b{font-size:14px}header a,header button{font-size:16px}.console{grid-template-columns:minmax(0,1fr)}.scrub span{min-width:55px}.pick>*{max-width:100%}}

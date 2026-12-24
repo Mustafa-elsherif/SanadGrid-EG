@@ -1,18 +1,21 @@
+import {english,switcher} from './locale.mjs'
+import {lesson} from './wisal-en.mjs'
 import {plans,replay,inflow} from './balance.mjs'
 const $=id=>document.getElementById(id)
 const fmt=x=>x.toFixed(2)
 const text=(id,s)=>$(id).textContent=s
-const action=['راحة','نزح','صيانة']
-const names=['نزح مبكر','منتصف النهار','ثابت تاريخي','تنبؤ الأشجار','أيام مشابهة','أقل ندم','معرفة المستقبل']
+const actionsAr=['راحة','نزح','صيانة']
+const namesAr=['نزح مبكر','منتصف النهار','ثابت تاريخي','تنبؤ الأشجار','أيام مشابهة','أقل ندم','معرفة المستقبل']
 function kit(){
  const storm=[inflow.slice().sort((a,b)=>b-a),inflow,inflow.slice().reverse()][$('storm').selectedIndex]
  return {storm,panels:Number($('panels').value),capacity:Number($('capacity').value)}
 }
 function simulate(series,decision){return replay(series,decision,kit())}
 let records,record,plan,locked=false,timer,revision=0
+let action=actionsAr,names=namesAr
 const [intro,hint]=[$('headline').textContent,$('hint').textContent]
 function stop(){
- clearInterval(timer);timer=null;text('play','▶ تشغيل')
+ clearInterval(timer);timer=null;text('play',(english?'▶ Play':'▶ تشغيل'))
 }
 function frame(){
  bands()
@@ -47,7 +50,7 @@ function render(){
   for(const [tag,value] of [['strong',String(i+9).padStart(2,'0')+':00'],['span',fmt(record[locked?1:2][i]*kit().panels*.78)],['b',action[a]],['i','+ '+kit().storm[i]+' m³']]){
    const e=document.createElement(tag);e.textContent=value;b.append(e)
   }
-  b.title='نطاق الإشعاع التاريخي 10–90% · '+record[3][i]+' – '+record[4][i]+' kWh/m²'
+  b.title=(english?'Historical range 10–90% · ':'نطاق الإشعاع التاريخي 10–90% · ')+record[3][i]+' – '+record[4][i]+' kWh/m²'
   b.onclick=()=>{
     stop();$('hour').value=i
     if(locked){frame();return}
@@ -61,23 +64,25 @@ function render(){
  $('reveal').disabled=count(1)!==3||count(2)!==1
  $('policy').disabled=locked
  $('result').hidden=!locked
- text('mode',locked?'إعادة تشغيل بالقياسات الفعلية':'محاكاة بتوقّع الأشجار')
- text('unit',locked?'طاقة من الإشعاع المقاس · ك.و.س':'طاقة شمسية متوقعة · ك.و.س')
- text('key',locked?'اختار ساعة لفحصها':'اضغط للتبديل بين راحة ونزح وصيانة')
- text('headline',intro);text('hint',hint)
- text('reveal',locked?'أعد التدريب على نفس اليوم':'ثبّت القرار واكشف النتيجة ←')
- text('status','نزح '+count(1)+'/3  ·  صيانة '+count(2)+'/1')
+ text('mode',locked?(english?'Measured replay':'إعادة تشغيل بالقياسات الفعلية'):(english?'Tree forecast':'محاكاة بتوقّع الأشجار'))
+ text('unit',locked?(english?'Energy from measured irradiation · kWh':'طاقة من الإشعاع المقاس · ك.و.س'):(english?'Forecast solar energy · kWh':'طاقة شمسية متوقعة · ك.و.س'))
+ text('key',locked?(english?'Select an hour to inspect':'اختار ساعة لفحصها'):(english?'Tap to cycle through idle, pump and service':'اضغط للتبديل بين راحة ونزح وصيانة'))
+ text('headline',english?lesson[intro]:intro);text('hint',english?lesson[hint]:hint)
+ text('reveal',locked?(english?'Try the same day again':'أعد التدريب على نفس اليوم'):(english?'Lock schedule and reveal →':'ثبّت القرار واكشف النتيجة ←'))
+ text('status',english?'Pump '+count(1)+'/3 · Service '+count(2)+'/1':'نزح '+count(1)+'/3  ·  صيانة '+count(2)+'/1')
  if(locked){
    const score=simulate(record[1],plan)
-   text('headline',fmt(score.loss)+' نقطة خسارة')
-   text('hint','انسكب '+fmt(score.spill)+' م³ وتبقّى '+fmt(score.water)+' م³. عجز الأحمال الأساسية '+fmt(score.baseGap)+' ك.و.س وعجز الصيانة '+fmt(score.shopGap)+' ك.و.س.')
-   text('status','مقارنة الخطط · الأقل أفضل')
+   text('headline',fmt(score.loss)+(english?' loss points':' نقطة خسارة'))
+   text('hint',english?
+     'Overflow '+fmt(score.spill)+' m³. Water left '+fmt(score.water)+' m³. Unmet demand '+fmt(score.baseGap)+' kWh for essentials and '+fmt(score.shopGap)+' kWh for service.':
+     'انسكب '+fmt(score.spill)+' م³ وتبقّى '+fmt(score.water)+' م³. عجز الأحمال الأساسية '+fmt(score.baseGap)+' ك.و.س وعجز الصيانة '+fmt(score.shopGap)+' ك.و.س.')
+   text('status',(english?'Plan comparison · lower is better':'مقارنة الخطط · الأقل أفضل'))
    $('bars').replaceChildren()
    const best=Math.min(...plans.map(p=>simulate(record[1],p).loss))
    const values=[score.loss,...record[5].map(id=>simulate(record[1],plans[id]).loss),best]
    values.forEach((v,i)=>{
      const line=document.createElement('div'),label=document.createElement('span')
-     label.textContent=['قرارك',...names][i]
+     label.textContent=[(english?'Your plan':'قرارك'),...names][i]
      line.append(label,fmt(v));$('bars').append(line)
    })
  }
@@ -112,7 +117,7 @@ async function load(){
 $('hour').oninput=()=>{stop();frame()}
 $('play').onclick=()=>{
  if(timer){stop();return}
- $('hour').value=0;frame();text('play','Ⅱ إيقاف')
+ $('hour').value=0;frame();text('play',(english?'Ⅱ Pause':'Ⅱ إيقاف'))
  timer=setInterval(()=>{$('hour').stepUp();frame();if($('hour').value==='7')stop()},900)
 }
 for(const id of ['capacity','panels','storm'])$(id).onchange=()=>{if(record){stop();render()}}
@@ -132,13 +137,21 @@ $('save').onclick=()=>{
  a.download='Wisal-'+log.station+'-'+log.date+'.json';a.click()
  setTimeout(()=>URL.revokeObjectURL(a.href),3000)
 }
-function fail(){text('hint','تعذر تحميل القياسات. أعد فتح الصفحة من خادم الويب.')}
+function fail(){text('hint',(english?'Cannot load measurements. Reopen from a web server.':'تعذر تحميل القياسات. أعد فتح الصفحة من خادم الويب.'))}
+switcher(lesson,()=>{
+ action=english?['Idle','Pump','Service']:actionsAr
+ names=english?['Early pumping','Midday','Historical fixed','Tree forecast','Similar days','Minimax regret','Perfect foresight']:namesAr
+ stop()
+ if(record)render()
+})
 load().catch(fail)
 function bands(){
  const [,actual,forecast,low,high]=record
  const hit=actual.filter((v,i)=>v>=low[i]&&v<=high[i]).length
  const difference=kit().panels*.78*actual.reduce((sum,x,i)=>sum+x-forecast[i],0)
- text('debrief',locked?'طاقة الشمس المحسوبة من القياس '+(difference<0?'أقل':'أعلى')+' من التوقع بمقدار '+fmt(Math.abs(difference))+' ك.و.س. داخل النطاق '+hit+' من 8 ساعات.':'اختار ساعة لمراجعة توقعها. قراءة اليوم تفضل مخفية لحد تثبيت الجدول.')
+ text('debrief',english?(locked?
+  'Measured solar energy minus forecast '+fmt(difference)+' kWh. '+hit+' of 8 hours fell within the band.':
+  'Select an hour to inspect the forecast. Measurements stay hidden until you lock the schedule.'):locked?'طاقة الشمس المحسوبة من القياس '+(difference<0?'أقل':'أعلى')+' من التوقع بمقدار '+fmt(Math.abs(difference))+' ك.و.س. داخل النطاق '+hit+' من 8 ساعات.':'اختار ساعة لمراجعة توقعها. قراءة اليوم تفضل مخفية لحد تثبيت الجدول.')
  $('bands').replaceChildren()
  for(let t=0;t<8;t++){
    const button=document.createElement('button'),label=document.createElement('span')

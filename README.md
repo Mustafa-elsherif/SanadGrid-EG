@@ -1,6 +1,6 @@
 # سَنَد · SanadGrid-EG
 
-[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/SanadGrid-EG/) · [English dashboard](https://mustafa-elsherif.github.io/SanadGrid-EG/?lang=en)
+[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/SanadGrid-EG/) · [English dashboard](https://mustafa-elsherif.github.io/SanadGrid-EG/?lang=en) · [Wisal in English](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html?lang=en)
 
 المنصة بتفتح بالعربي. تقدر تغيّر اللغة من غير ما تفقد السيناريو أو ترتيب الجدول أو بحثك. ملف CSV بيتنزّل بلغة العرض.
 

@@ -67,6 +67,18 @@ def exercise(page, width):
     page.select_option("#policy","5")
     page.click("#reveal")
     assert page.locator("#bars div").count()==8
+
+    page.click("#language")
+    assert page.locator("html").get_attribute("lang") == "en"
+    assert page.evaluate("document.documentElement.scrollWidth") <= width
+
+    assert "Plan comparison" in page.inner_text("#status")
+    assert page.locator("#bands em").count() == 8
+    page.click("#brief")
+    assert "How" in page.inner_text("#guide")
+    page.click("#close")
+    page.click("#language")
+    assert page.locator("#bands em").count() == 8
     assert page.locator("#bands em").count()==8
     page.locator("#bands button").first.click()
     assert page.locator("#hour").input_value()=="0"
