@@ -75,3 +75,18 @@ footer{padding:10px 0}
 @font-face{font-family:Cairo;src:url(cairo.woff2) format('woff2');font-weight:200 1000;font-display:swap}
 body,#slots b{font-family:Cairo,Arial,sans-serif}
 @media(max-width:520px){header{flex-wrap:wrap;gap:9px}header a{font-size:14px}header button{font-size:13px;padding-inline:6px}.brand{font-size:23px}}
+.evidence{display:grid;grid-template-columns:34% 1fr;gap:32px;align-items:center;border-block:1px solid var(--line);padding:22px 0}
+.evidence figure{margin:0}
+.evidence img{width:100%;aspect-ratio:1;object-fit:cover}
+.evidence figcaption,.keys{font-size:13px;color:var(--muted)}
+.evidence h2{margin:4px 0 10px}
+.evidence p{margin:10px 0}
+#debrief{color:var(--w)}
+#bands{display:flex;gap:3px}
+#bands button{position:relative;flex:1;min-width:0;height:132px;padding:0;border:1px solid var(--line);font:12px monospace;background:linear-gradient(180deg,#24343a,#0d1718)}
+#bands span{position:absolute;bottom:5px;left:0;right:0}
+#bands i{position:absolute;left:22%;width:56%;background:#486573;min-height:1px}
+#bands b{position:absolute;left:14%;width:72%;border-top:2px solid var(--a)}
+#bands em{position:absolute;left:50%;transform:translate(-50%,50%);width:9px;height:9px;border-radius:50%;background:#78ffe0;box-shadow:0 0 0 1px #10181a}
+#bands button[aria-pressed=true]{border-color:var(--w)}
+@media(max-width:780px){.evidence{grid-template-columns:1fr;gap:15px}.evidence figure{order:2}.evidence img{aspect-ratio:2;object-position:50% 60%}}

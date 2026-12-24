@@ -36,6 +36,7 @@ def exercise(page, width):
         page.screenshot(path="docs/images/live.png",full_page=True)
     page.goto(f"http://127.0.0.1:{http.server_port}/wisal.html",wait_until="networkidle")
     page.wait_for_selector("#slots button")
+    assert page.locator("#bands em").count()==0
     assert page.locator("#day option").count()==313
     page.locator("#slots button").first.click()
     assert page.locator("#reveal").is_disabled()
@@ -46,6 +47,9 @@ def exercise(page, width):
     page.select_option("#policy","5")
     page.click("#reveal")
     assert page.locator("#bars div").count()==8
+    assert page.locator("#bands em").count()==8
+    page.locator("#bands button").first.click()
+    assert page.locator("#hour").input_value()=="0"
     with page.expect_download():
         page.click("#save")
     page.click("#reveal")

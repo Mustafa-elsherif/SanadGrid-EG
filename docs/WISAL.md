@@ -51,3 +51,9 @@ Follow [setup](RUNBOOK.md), then run from the project root.
     python -m http.server 8000 --directory web --bind 127.0.0.1
 
 Open /wisal.html. Node verifies water conservation and the optimum against all 164,920 day-plan pairs, and checks 27 robust mean losses against the Python implementation. For a competition demo, use the local copy to avoid connectivity issues. No hardware control or external APIs.
+
+## Reading the after-action plot
+
+Before committing, inspect the tree point forecast and 10th–90th percentile band of the 25 neighbors. After committing, compare each dot to the band or select an hour to read irradiation in kWh/m². The daily difference uses only the eight modeled hours and the selected array size. The browser rounds exported series to four decimals.
+
+The accompanying [Benban Solar Park](https://commons.wikimedia.org/wiki/File:Benban_Solar_Park.jpg) image is credited to Copernicus Sentinel-2, ESA, 29 July 2020. Contains modified Copernicus Sentinel data 2020. Used solely to illustrate the region. It is independent of both the 2010 replay and the illustrative basin. Arabic type is [Cairo, SIL OFL](../web/cairo-LICENSE.txt).

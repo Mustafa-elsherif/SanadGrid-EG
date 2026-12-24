@@ -15,6 +15,7 @@ function stop(){
  clearInterval(timer);timer=null;text('play','▶ تشغيل')
 }
 function frame(){
+ bands()
  const t=Number($('hour').value)
  const f=simulate(record[locked?1:2],plan).frames[t]
  text('clock',String(9+t).padStart(2,'0')+':00 → '+(10+t)+':00')
@@ -133,3 +134,28 @@ $('save').onclick=()=>{
 }
 function fail(){text('hint','تعذر تحميل القياسات. أعد فتح الصفحة من خادم الويب.')}
 load().catch(fail)
+function bands(){
+ const [,actual,forecast,low,high]=record
+ const hit=actual.filter((v,i)=>v>=low[i]&&v<=high[i]).length
+ const difference=kit().panels*.78*actual.reduce((sum,x,i)=>sum+x-forecast[i],0)
+ text('debrief',locked?'طاقة الشمس المحسوبة من القياس '+(difference<0?'أقل':'أعلى')+' من التوقع بمقدار '+fmt(Math.abs(difference))+' ك.و.س. داخل النطاق '+hit+' من 8 ساعات.':'اختار ساعة لمراجعة توقعها. قراءة اليوم تفضل مخفية لحد تثبيت الجدول.')
+ $('bands').replaceChildren()
+ for(let t=0;t<8;t++){
+   const button=document.createElement('button'),label=document.createElement('span')
+   label.textContent=String(t+9).padStart(2,'0')
+   button.setAttribute('aria-pressed',String(Number($('hour').value)===t))
+   const info=label.textContent+':00 · '+fmt(forecast[t])+' kWh/m²'+(locked?' → '+fmt(actual[t])+' kWh/m²':'')
+   button.title=info;button.setAttribute('aria-label',info)
+   button.append(label)
+   const mark=(tag,value)=>{
+     const node=document.createElement(tag)
+     node.style.bottom=(25+80*value)+'px'
+     button.append(node);return node
+   }
+   mark('i',low[t]).style.height=80*(high[t]-low[t])+'px'
+   mark('b',forecast[t])
+   if(locked)mark('em',actual[t])
+   button.onclick=()=>{stop();$('hour').value=t;frame();$('bands').children[t].focus({preventScroll:true});text('debrief',info)}
+   $('bands').append(button)
+ }
+}
