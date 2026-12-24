@@ -1,5 +1,9 @@
 # سَنَد · SanadGrid-EG
 
+**[Size solar and storage against recorded station days](https://mustafa-elsherif.github.io/SanadGrid-EG/)** · Change a scenario, inspect the paired values and export the matching records.
+
+Photo for context only · <a href="https://commons.wikimedia.org/wiki/File:Benban_Solar_Park.jpg">مجمّع بنبان، أسوان · ٢٩ يوليو ٢٠٢٠</a><br><span dir="ltr">Contains modified Copernicus Sentinel data 2020</span>. The figures below use the documented data and scenario assumptions.
+
 **[وِصال · تدرّب على مواجهة السيول](https://mustafa-elsherif.github.io/SanadGrid-EG/wisal.html)** · [Research and live demo guide](docs/WISAL.md) · [Notebook](notebooks/04-wisal.ipynb)
 
 ![Wisal flood response simulator](docs/images/wisal.jpg)
