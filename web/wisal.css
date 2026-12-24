@@ -72,3 +72,6 @@ footer{padding:10px 0}
 #stress .pick{margin:10px 0;flex-wrap:wrap}
 #stress p{font-size:14px;color:var(--muted)}
 #stress select{margin-inline-start:5px}
+@font-face{font-family:Cairo;src:url(cairo.woff2) format('woff2');font-weight:200 1000;font-display:swap}
+body,#slots b{font-family:Cairo,Arial,sans-serif}
+@media(max-width:520px){header{flex-wrap:wrap;gap:9px}header a{font-size:14px}header button{font-size:13px;padding-inline:6px}.brand{font-size:23px}}
