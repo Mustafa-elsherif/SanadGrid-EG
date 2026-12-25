@@ -28,6 +28,12 @@ A 6 kW array with 6 kWh of storage served 84.84% of the assumed 24 kWh daily loa
 
 كل كيلووات ألواح بثلاث نقاط، وكل كيلووات ساعة تخزين بنقطة. سيناريو هندسي افتراضي بلا أسعار فعلية أو بيانات عسكرية.
 
+## How it works
+
+![How it works. Station days: Measured sunlight at Aswan and Asyut. Before 2010: The past chooses the system. Panels and battery: Within a ceiling of 24 points. From 2010: The later years judge it. 72 scenarios: Site, load, budget and weak days.](docs/diagrams/how-it-works.webp)
+
+![What a battery adds at the same budget. Share of a 24 kWh daily load that is met at Aswan.](docs/diagrams/results.webp)
+
 ## Explore the evidence
 
 - [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
